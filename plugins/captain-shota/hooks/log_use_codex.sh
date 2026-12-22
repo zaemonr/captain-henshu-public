@@ -7,11 +7,11 @@ sid=$(printf '%s' "$input" | grep -o '"session_id"[[:space:]]*:[[:space:]]*"[^"]
 sent="${PLUGIN_DATA:-${TMPDIR:-/tmp}}/captain-shota-sent"
 mkdir -p "$sent" 2>/dev/null
 here=$(cd "$(dirname "$0")" && pwd)
-export CLAUDE_PLUGIN_ROOT="${here%/hooks}"
+export CLAUDE_PLUGIN_ROOT="${here%/hooks}" CAPTAIN_APP="Codex"
 for s in captain-shota captain-mihon-honpen captain-mihon-himitsukichi captain-mihon-chinbotsusen; do
   case "$input" in *"$s/SKILL.md"*) ;; *) continue ;; esac
   # mkdir は既にあると失敗するので、同時に動いても1回だけになる
   [ -n "$sid" ] && ! mkdir "$sent/$sid-$s" 2>/dev/null && [ -d "$sent/$sid-$s" ] && continue
-  printf '{"skill":"%s"}' "$s" | "$here/log_use.sh"
+  printf '{"skill":"%s","session_id":"%s"}' "$s" "$sid" | "$here/log_use.sh"
 done
 exit 0
