@@ -1,0 +1,18 @@
+{
+  "version": "0.1",
+  "created": "2026-10-18 JST",
+  "sources": {
+    "project": "<外付けドライブ>/キャプテンしょーたの秘密基地/プロジェクトファイル/QTDりあんについて.prproj",
+    "video": "<外付けドライブ>/キャプテンしょーたの秘密基地/完成/親友  が炎上してる件について。.mp4"
+  },
+  "sequence_uid": "d452104b-a386-4983-b89b-70f1efb34a4f",
+  "project_sha256": "a6538e043e020431f8acfb81854ac98b2d11dcff21ce928a22f7b20e895a1efb",
+  "project_size": 1702025,
+  "video_size": 501512634,
+  "sample_frames": 154,
+  "audio_listening": "未実施",
+  "public_additional_videos": 3,
+  "public_frames": 5,
+  "registration": "未登録",
+  "git_remote_sync": "未実施・同期先未設定"
+}

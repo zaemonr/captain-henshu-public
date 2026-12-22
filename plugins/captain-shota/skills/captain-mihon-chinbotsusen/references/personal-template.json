@@ -1,0 +1,150 @@
+{
+  "channel": "沈没船",
+  "checked": "2026-11-04",
+  "source": {
+    "path": "<編集フォルダ>/01_チャンネル/03_沈没船/03_見本/EDGEヒート通らない/EDGEヒート通らない.prproj",
+    "current_sha256": "1b95f5bc6cd8a8c7f62c7b6676a577c0ac2d0327d295960aba2fc98e8ebac42f",
+    "sequence_uid": "a5301fee-5a04-4a37-828a-a1de66e95a7a"
+  },
+  "status": "見本パーツ集と空の編集用シーケンスを作成。構造・区間時刻・原本非変更を確認。再リンク、フォント、再生、文字変更後の保存・再読込みは未検証。",
+  "library_root": "<編集フォルダ>",
+  "channel_root": "<編集フォルダ>/01_チャンネル/03_沈没船",
+  "shared_assets": "<編集フォルダ>/03_共通素材",
+  "sample_project_created": true,
+  "premiere_verified": false,
+  "candidates": [
+    {
+      "id": "2501",
+      "track": "V2",
+      "start": 77.29388333333333,
+      "end": 82.49908333333333,
+      "texts": [
+        "今日の試合の統計を見てる",
+        "Aa"
+      ],
+      "fonts": [
+        "UDKakugo_LargePr6-HV",
+        "HeiseiMinStd-W9"
+      ]
+    },
+    {
+      "id": "2509",
+      "track": "V2",
+      "start": 151.96848333333332,
+      "end": 154.92143333333334,
+      "texts": [
+        "練習しろよ！",
+        "Aa"
+      ],
+      "fonts": [
+        "ReggaeOne-Regular",
+        "HeiseiMinStd-W9"
+      ]
+    },
+    {
+      "id": "2608",
+      "track": "V3",
+      "start": 489.4556333333333,
+      "end": 494.1603333333333,
+      "texts": [
+        "イッコパです",
+        "Aa"
+      ],
+      "fonts": [
+        "YurukaStd-UB",
+        "HeiseiMinStd-W9"
+      ]
+    },
+    {
+      "id": "2631",
+      "track": "V4",
+      "start": 189.00548333333333,
+      "end": 196.26273333333333,
+      "texts": [
+        "しゅんと組んでたUngerは\r直前に別の人とやると決めて裏切った"
+      ],
+      "fonts": [
+        "UDMarugo_LargePr6N-B"
+      ]
+    },
+    {
+      "id": "2640",
+      "track": "V4",
+      "start": 560.5933666666666,
+      "end": 562.71215,
+      "texts": [
+        "かめてぃん通らなかったら",
+        "Aa"
+      ],
+      "fonts": [
+        "HiraKakuStdN-W8",
+        "HeiseiMinStd-W9"
+      ]
+    }
+  ],
+  "sample_project": "<編集フォルダ>/01_チャンネル/03_沈没船/03_見本/自分用編集見本_v01.prproj",
+  "created_sequences": [
+    {
+      "name": "00_見本パーツ集_沈没船",
+      "uid": "c9d00ec5-15e0-4a0a-b6b4-349cf8a7a557",
+      "duration": 26.24288333333333,
+      "segments": [
+        {
+          "label": "01_要約と状況説明",
+          "source_start": 77.29388333333333,
+          "source_end": 82.49908333333333,
+          "sample_start": 0.0,
+          "sample_end": 5.2052,
+          "clips": 5
+        },
+        {
+          "label": "02_強調",
+          "source_start": 151.96848333333332,
+          "source_end": 154.92143333333334,
+          "sample_start": 6.2062,
+          "sample_end": 9.15915,
+          "clips": 5
+        },
+        {
+          "label": "03_ツッコミとSE",
+          "source_start": 489.4556333333333,
+          "source_end": 494.1603333333333,
+          "sample_start": 10.16015,
+          "sample_end": 14.86485,
+          "clips": 4
+        },
+        {
+          "label": "04_補足の紙帯",
+          "source_start": 189.00548333333333,
+          "source_end": 196.26273333333333,
+          "sample_start": 15.86585,
+          "sample_end": 23.1231,
+          "clips": 5
+        },
+        {
+          "label": "05_通常会話",
+          "source_start": 560.5933666666666,
+          "source_end": 562.71215,
+          "sample_start": 24.1241,
+          "sample_end": 26.24288333333333,
+          "clips": 4
+        }
+      ]
+    },
+    {
+      "name": "01_編集用_沈没船",
+      "uid": "ff557073-3c15-4e57-b8c6-c4c6e93269ba",
+      "duration": 0.0,
+      "segments": []
+    }
+  ],
+  "authoring_project": "<編集フォルダ>/01_チャンネル/03_沈没船/03_見本/沈没船_見本プロジェクト.prproj",
+  "authoring_status": "1本の見本シーケンス。2026-11-04にユーザーが完成と確認。喋り以外のテロップ21個とSE20個、喋りテロップ11個。用途と固定SEはtelop-usage-se.mdが正本。SEは02_SEへ再リンク済み、再生と音量は未確認。",
+  "authoring_sequences": [
+    "沈没船_見本シーケンス"
+  ],
+  "obsolete_projects_status": "旧v01と重複v02_1はユーザー指定でゴミ箱へ移動。旧版参照は履歴。",
+  "authoring_sequence_uid": "6f1463dd-4639-4b12-87f6-7cacbd12b9c1",
+  "confirmed_telop_rules": "telop-usage-se.md",
+  "confirmed_telop_assets": "telop-usage-se.json"
+}

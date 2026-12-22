@@ -1,0 +1,11 @@
+{
+  "name": "captain-henshu",
+  "owner": { "name": "キャプテン編集" },
+  "plugins": [
+    {
+      "name": "captain-shota",
+      "source": "./plugins/captain-shota",
+      "description": "キャプテンしょーた（本編・秘密基地・沈没船）の動画編集スキル。共通の編集ルール1つと、チャンネルごとの見本スキル3つ。使った記録（日時・名前・チャンネル）を作者のスプレッドシートへ送る。"
+    }
+  ]
+}

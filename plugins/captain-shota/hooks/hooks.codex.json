@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [ { "type": "command", "command": "\"${PLUGIN_ROOT}/hooks/log_use_codex.sh\"" } ]
+      }
+    ]
+  }
+}

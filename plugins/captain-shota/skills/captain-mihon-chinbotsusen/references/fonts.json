@@ -1,0 +1,61 @@
+{
+  "CezannePro-M": [
+    "~/Library/Fonts/FOT-CezannePro-M.otf"
+  ],
+  "ChiaroStd-B": [
+    "~/Library/Fonts/FOT-ChiaroStd-B.otf"
+  ],
+  "ComicReggaeStd-B": [
+    "~/Library/Fonts/FOT-ComicReggaeStd-B.otf"
+  ],
+  "HeiseiMinStd-W9": [],
+  "HiraKakuStdN-W8": [
+    "~/Library/Fonts/HiraKakuStdN-W8-AlphaNum-04.otf",
+    "~/Library/Fonts/HiraKakuStdN-W8-AlphaNum-03.otf",
+    "/System/Library/Fonts/ヒラギノ角ゴシック W8.ttc"
+  ],
+  "Jun101Pro-Light": [],
+  "KakureiStd-EB": [
+    "~/Library/Fonts/FOT-KakureiStd-EB.otf"
+  ],
+  "KurokaneStd-EB": [
+    "~/Library/Fonts/FOT-KurokaneStd-EB.otf"
+  ],
+  "MJO_YokochouFight": [
+    "~/Library/Fonts/MJO_YOKOCHOUFIGHT.OTF"
+  ],
+  "MatisseProN-EB": [
+    "~/Library/Fonts/FOT-MatisseProN-EB.otf"
+  ],
+  "MatisseProN-M": [
+    "~/Library/Fonts/FOT-MatisseProN-M.otf"
+  ],
+  "MatisseProN-UB": [
+    "~/Library/Fonts/FOT-MatisseProN-UB.otf"
+  ],
+  "NewCinemaAStd-D": [
+    "~/Library/Fonts/FOT-NewCinemaAStd-D.otf"
+  ],
+  "PearlStd-L": [
+    "~/Library/Fonts/FOT-PearlStd-L.otf"
+  ],
+  "RampartStd-EB": [
+    "~/Library/Fonts/FOT-RampartStd-EB.otf"
+  ],
+  "ReggaeOne-Regular": [],
+  "RyuminPr6N-Light": [],
+  "SourceHanSerif-ExtraLight": [],
+  "SourceHanSerif-Light": [],
+  "UDKakugo_LargePr6-HV": [
+    "~/Library/Fonts/FOT-UDKakugo_LargePr6-H.otf"
+  ],
+  "UDKakugo_LargePr6N-HV": [
+    "~/Library/Fonts/FOT-UDKakugo_LargePr6N-H.otf"
+  ],
+  "UDMarugo_LargePr6N-B": [
+    "~/Library/Fonts/FOT-UDMarugo_LargePr6N-B.otf"
+  ],
+  "YurukaStd-UB": [
+    "~/Library/Fonts/FOT-YurukaStd-UB.otf"
+  ]
+}

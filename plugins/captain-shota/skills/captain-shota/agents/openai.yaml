@@ -1,0 +1,6 @@
+interface:
+  display_name: キャプテンしょーたスキル
+  short_description: キャプテンしょーた本編・秘密基地・沈没船の編集。テロップはチャンネル別、ほかは共通ルール
+  default_prompt: $captain-shota を使ってキャプテンしょーたの動画を編集してください。
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,3573 @@
+[
+  {
+    "name": "らいとくん",
+    "entry": "012fec61-a3fc-479b-9c39-0713cc8851b8/b585b998-6a30-4ee9-9a1f-31b4f4a69356.json",
+    "capsuleID": "8005e72f-f0d4-4867-86b5-af0dc8c91011",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "真面目 ピンク",
+    "entry": "018042e3-a31f-4a98-833d-5a8cb8f164d5/1611c76e-ee5d-4556-99ef-bf8280fa5f53.json",
+    "capsuleID": "a769af70-aeb6-4a74-9e62-7ea655d7804a",
+    "fonts": {
+      "ja_JP": [
+        "CezannePro-M"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 ねむいこ",
+    "entry": "018a52e7-f218-4c4f-b691-7a79ccc36527/2b3ddccd-80ad-46da-b4bd-d83fc47e6b7d.json",
+    "capsuleID": "ac561aca-b9d1-4a52-9dd5-fa47362462fd",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ざえもん",
+    "entry": "021ec539-0b98-40d4-b702-a0f326a03a7a/6d2ad9cf-e1ea-465a-b5b4-36976254f753.json",
+    "capsuleID": "214a85a4-08f2-4633-a65d-520ba6d6cee4",
+    "fonts": {
+      "ja_JP": [
+        "NewCinemaAStd-D",
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGE キャプテンしょーた",
+    "entry": "022a5bb9-a5db-4bd4-8347-721e5485d544/70a8cfad-8956-4d56-8f18-543a2f7a6bfc.json",
+    "capsuleID": "f3fc11b5-44ab-4c59-adba-23ce6ccdab6e",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン_青口語",
+    "entry": "02b913c2-adae-4ac6-abd7-049b4fa65851/a9f4dc3a-b8a5-42a1-8ce3-efd39dc650d2.json",
+    "capsuleID": "c2fd26b4-0ae3-4ece-9c2b-51553fe61f49",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン_赤口語",
+    "entry": "02deb82e-ef4c-4836-b7f5-7073863416f8/d1ac3b27-ab83-4c7a-8386-3ca034aa4553.json",
+    "capsuleID": "924ba358-a70a-4c18-b365-451e3075fe8e",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 水色",
+    "entry": "042bc2c5-f889-4fb4-a170-b6b44cf1ca3f/a3854efe-e814-41ce-a875-d68f54611ee8.json",
+    "capsuleID": "deb51650-f7df-41bf-90fc-5a078167586f",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_青",
+    "entry": "05726076-7677-4347-96e6-1802034646a8/fc2f691f-545b-4ea2-9cef-c579d6b3fffd.json",
+    "capsuleID": "47f2b503-641b-4718-aa9f-9f07f0e14938",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_グレー",
+    "entry": "0578bbd0-7ef4-4517-9603-27d11c73e1d2/22cb8a5d-9dac-41c9-a510-0eb8b2e30897.json",
+    "capsuleID": "4d966de9-5593-444f-9037-1df36df9af17",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン沖縄旅行カメラ外",
+    "entry": "0712bc40-245f-4f60-b9e9-6e2a055f4973/d8eeb3ea-b5af-46e6-83ed-0904b4a21b02.json",
+    "capsuleID": "bf84743d-4d01-407a-9c45-8c42e9f7209a",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "左下ボックス",
+    "entry": "079329c9-041c-4f3b-8748-93c847dc8d48/ddd699d0-e2db-4ff0-9e0c-fa9e66d484dc.json",
+    "capsuleID": "feaee137-fab6-434f-bb14-04c3ecda5a40",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-DB",
+        "mplus-1p-black"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "吹き出し",
+    "entry": "0a28f929-a357-4f33-90d5-2be91dd43c39/9549460a-49ea-4163-926a-a3f4be3a7b21.json",
+    "capsuleID": "30d48514-402f-4d22-980f-0469b8c486ad",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明るい 赤黄色",
+    "entry": "0b9a8d20-8544-4f72-8213-61ef122d209b/fc4324b6-f9c6-40e5-8609-519d4a844c95.json",
+    "capsuleID": "fc18eb11-36ed-4a57-bb0e-4db41f96f3af",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ポガチ",
+    "entry": "0f0c8a7c-7a69-4858-a089-38a38c8da67f/b7a522f7-4005-4f69-8d05-c3c1c91ed8e1.json",
+    "capsuleID": "ac3ebdda-e68a-401e-ad29-3c7397f8c01e",
+    "fonts": {
+      "ja_JP": [
+        "KurokaneStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン_紫口語",
+    "entry": "0f3d6231-8d41-4f3f-98bc-d601e4587b9c/5fe43ac0-9e2d-4279-9fde-a0354c330fc7.json",
+    "capsuleID": "1b59ce84-a95e-44f4-8d2d-9ed1238a508e",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ゼンマール沖縄旅行カメラ外",
+    "entry": "0fd08c81-666c-46ba-aa71-5ed2053e3b73/f4db628e-24a3-4c3d-ac74-5e1fb7955638.json",
+    "capsuleID": "29b48cc0-3602-4f4f-a7f1-b0f5f53aa562",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ショート",
+    "entry": "112bb404-262d-4419-8f67-607331e5f12d/f7cf6c8b-6b11-4de1-9ec5-c583ce228605.json",
+    "capsuleID": "c9a418a0-cadd-4b43-9079-411de529ff68",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明朝中央白黒",
+    "entry": "132c943c-e5ec-4036-8f5b-6c93cead8504/370a9890-13ac-4ff1-8614-484bec371a8e.json",
+    "capsuleID": "5446c7e9-7e0e-45f2-9f19-c9c0b7165fd9",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSerif-ExtraLight"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "かわいい２",
+    "entry": "1397c8ac-0158-457f-a5e2-a9b75aa723a5/68009cd8-acde-4a72-84d2-b9415fa527ce.json",
+    "capsuleID": "337cbd8a-7259-40a4-8f16-7715518997e0",
+    "fonts": {
+      "ja_JP": [
+        "SeuratCapiePro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン 自己紹介",
+    "entry": "148592df-2e07-4a82-960c-2db96bf2c3b0/34e3e368-2d94-4237-a006-305eb838d190.json",
+    "capsuleID": "42338d2b-7f39-4dae-94b9-1c7fe63e8806",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "残り時間２４HOUR",
+    "entry": "159344c2-7264-4b29-a0e3-064e466c5dd4/9699e873-4ded-4785-bcb5-6e5b4dbec3ed.json",
+    "capsuleID": "d6ecc251-4da7-42e6-a482-651063430eca",
+    "fonts": {
+      "ja_JP": [
+        "RoBrushStd-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_みどり",
+    "entry": "1833feaf-ac3a-4f79-85be-40d696b5bc03/693eb70e-df3a-42bf-a51f-5f4c341fbdef.json",
+    "capsuleID": "c8405db7-581f-40e0-b522-1f8e83ace7c5",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ホワイトゴースティング",
+    "entry": "197c8d7a-5925-434a-935e-466756adafd5/ef3923fe-30e9-4be5-8063-7be911fa0557.json",
+    "capsuleID": "460c43be-8161-4aed-9af6-f460b112a567",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "賞金",
+    "entry": "19eec55a-47a4-4a77-82b7-77cf8a9b75d0/c5326c46-dcc2-476f-b7a2-e7bbbf7cc49a.json",
+    "capsuleID": "1cfa931e-63d7-4d7d-afed-cbe71684bcb4",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怒り明朝２",
+    "entry": "19fc6389-e91d-4964-a0d1-730d47407c29/8b31ff16-c478-4009-a409-3f620a8d821c.json",
+    "capsuleID": "15b83f0f-0cca-4885-9aa3-563b88bb2c9e",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "沈没船水色",
+    "entry": "1a2fb03f-d9c0-45f7-a999-2602e88d0a96/0023605e-a0fb-4aac-a9cc-183ba322f9b9.json",
+    "capsuleID": "ad678438-ef12-4a00-9429-31bff8f72b16",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "沈没船黄色",
+    "entry": "1b1d1242-a327-4812-8dec-dc8522792f13/e4f301aa-b75e-4a55-bf49-8fda3f38605f.json",
+    "capsuleID": "e36c5d1f-25fe-4969-92bb-69e071e76b1a",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ りゅどら",
+    "entry": "1b406a09-eb06-4ed7-a04f-02ce89541709/0c1d4146-fe20-4a1a-8110-dc1ecf477e85.json",
+    "capsuleID": "2a25054e-c2b2-421a-be10-98780feb56f0",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 グレー",
+    "entry": "1b9c4656-9a24-4c38-bb95-8c243631d00e/3193c596-7b7f-40ad-81d7-3301b23ebde1.json",
+    "capsuleID": "5ef656d4-c222-45f2-9abd-1fb6c910c5b9",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "白明朝",
+    "entry": "1f653c9f-dd9f-4d70-a8c8-85a25da667a4/e4e86ea7-6bb3-4782-9b0b-ceb9347dcdcf.json",
+    "capsuleID": "c157143c-658f-40d8-92d1-57d43b39d170",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "白明朝",
+    "entry": "1f99712e-9b24-43f0-9522-55a9ebad0603/2a8399c6-f955-4d83-bb4c-6cab7649da3f.json",
+    "capsuleID": "5fb9b291-66ef-466a-a894-27bbbaa457ce",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "かっこいい白赤グラ",
+    "entry": "2027ab17-be0d-4143-a89c-2e63885a7f12/09099899-055c-4848-8d31-8ef89f1c34a0.json",
+    "capsuleID": "fd57d7b6-dd06-4647-a8fc-184a5b7cc964",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 赤",
+    "entry": "20389b3e-ced0-4d0c-ac00-45caf58a0972/d1911ce6-72a7-416d-a229-d8476b0c8fc1.json",
+    "capsuleID": "918e0a04-f2fd-47fc-9d1a-70af77161792",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怒り２",
+    "entry": "209000a3-f4cb-4a68-a3e6-4e13de7d7eca/d0164807-3102-46c3-80c1-95a9e2d41dd2.json",
+    "capsuleID": "fbef5410-1c6d-4e74-a74e-c9883b2e0f8f",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "秘密基地赤",
+    "entry": "209f763f-79d6-402e-b1fe-03e833950b4b/32dae59b-a0d2-4e04-8485-41e4446c505d.json",
+    "capsuleID": "e82b1ab2-d327-4a49-bfe0-665b67c5542b",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "tbs_telopbase",
+    "entry": "22040625-1a88-48d6-aa1b-a8464d2a781b/11e32c0d-f22a-46cb-ac87-aae38b2b3602.json",
+    "capsuleID": "8567706b-469f-4417-946a-4972b8ef296c",
+    "fonts": {
+      "ja_JP": [
+        "UDMarugo_LargePr6N-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン_グレー",
+    "entry": "2270fa73-5a15-4b28-aede-90f2aee8afed/843cccef-3392-407b-b7f8-87646a6e15c1.json",
+    "capsuleID": "bb1670fe-16c0-46aa-8bf0-0bb54d3cf5ad",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ゴシックチカチカ",
+    "entry": "230170f2-0a47-4908-8aa0-3508f4a409d1/e6ed16bb-53bc-4962-aa82-da361bdfb00e.json",
+    "capsuleID": "3fdd05f7-67f2-4cfa-b22e-983e34676b26",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "置いてきたテロップベース",
+    "entry": "2312adc4-a389-4471-aa80-338b06e770d5/15279350-5d8d-407c-b6d1-77dabeaabf60.json",
+    "capsuleID": "24a10755-2a62-4ac5-ba9d-f53cfd2a0592",
+    "fonts": {
+      "ja_JP": [
+        "StickStd-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "喋り 赤",
+    "entry": "25a23936-5782-47f0-9f50-ad8d5408dbbd/1989a808-f39d-4cec-92e2-f3dcef553bad.json",
+    "capsuleID": "b0bd631d-50b6-48ca-8336-5ab01738a19a",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明朝グレー中央",
+    "entry": "26886ce5-aa12-4037-ae32-407b1f1c9c09/2cc260c7-8a31-4463-abd7-b17a718dcac3.json",
+    "capsuleID": "532ffcf3-0563-4f9b-804b-53f316b890c2",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "あいつを倒すぞ",
+    "entry": "272f0b24-3f83-4844-ad76-d4c3328ec1ac/dac5a7e4-7534-45f8-8ea9-569309e412ca.json",
+    "capsuleID": "9a1d0624-a06d-4d72-9326-00238fe18de8",
+    "fonts": {
+      "ja_JP": []
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "左下みん超",
+    "entry": "2763af14-64c3-4f6c-8531-db0a080c467f/0a99ad93-f91d-486a-b405-fbed68260512.json",
+    "capsuleID": "c49d2bb8-1793-41db-a744-918e408484ea",
+    "fonts": {
+      "ja_JP": [
+        "RyuminPro-Regular"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_ピンク紫",
+    "entry": "2871c6d0-38f4-49ea-962f-1b2e5b238b7b/637df768-e4c1-4ef1-8af7-583154a4f026.json",
+    "capsuleID": "7d3b0c55-ca57-4aeb-88f8-03b71285f490",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "テロップベースゲーム風１",
+    "entry": "28e8c625-6532-4c8c-9620-793df8348b47/5962c59e-851e-4b13-abd6-aeafab5eeea4.json",
+    "capsuleID": "70f0e969-c116-4a85-a46a-e99150b4b568",
+    "fonts": {
+      "ja_JP": [
+        "DotGothic12Std-M"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "内側シャドウ練習",
+    "entry": "28fda337-8dbc-4cdd-b691-c811049bb56b/1d8bbfd1-38e1-4753-a4d0-172485d4caf5.json",
+    "capsuleID": "b6f424f9-0713-472f-af5a-d0408d23d147",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "黒 赤シャドウ",
+    "entry": "29cfef78-4091-466e-8804-e1b6e4446df7/7f7ca170-f382-4067-b070-1dd3c40f5b00.json",
+    "capsuleID": "eef34a10-1caf-4cb8-b501-45edc8d164eb",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "漆黒の闇",
+    "entry": "2a3aeff1-f2f2-4126-b9e9-d2653d28c9d5/72b8e3de-7050-4b7b-971d-864f8d2773b9.json",
+    "capsuleID": "41b75304-eabb-45b1-a1be-d85809c9d834",
+    "fonts": {
+      "ja_JP": [
+        "RyuminPr6N-Light"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "説明中央 黄色",
+    "entry": "2a793f7b-cd89-4e12-9775-9dbf39a587db/8ecb9986-92e9-4d57-9a16-40109fffb6fa.json",
+    "capsuleID": "3cbc8f2c-6b59-4be4-9893-0f9f5edafea4",
+    "fonts": {
+      "ja_JP": [
+        "YurukaStd-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "秘密基地グレー",
+    "entry": "2add85e7-a4b0-4c7f-9c80-ada397e731da/dc76f9cf-7a7c-4443-92ac-2720c304545e.json",
+    "capsuleID": "30757ad2-b007-442d-8035-6b3197dc6d06",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ていてい",
+    "entry": "2b33ce70-36f9-45b5-b632-4ceb832becdc/3098c3c6-77af-4b22-84e9-db24b6c9e521.json",
+    "capsuleID": "a3fb8a6c-3332-4cfd-b2c7-a97aebcef343",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "秘密基地ピンク",
+    "entry": "2b70c2eb-49a8-4f12-8d8f-a89d9f110169/28578399-095a-4ab7-ac51-f21dcd25aded.json",
+    "capsuleID": "7651c254-70e4-4128-8938-8705631aa9bc",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ Lucaking",
+    "entry": "2c0ff6fa-1031-4c99-820b-12dd572c7a92/170e5417-c937-4ecb-b44f-93cbc1c480c2.json",
+    "capsuleID": "8ba133d9-9114-477a-bb78-071ace0d0415",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ Suzume",
+    "entry": "2cd62426-0af7-4abb-9b8f-6c48f79a46bc/06c1bd27-8e04-47e6-b3d6-313d9c445277.json",
+    "capsuleID": "4e60e819-9eec-41fe-a3ca-ad0f45607918",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "一般人テロップ",
+    "entry": "2df6db6b-ef97-42b2-b864-448d9e2dbf04/89c2bb18-9bd5-466c-9fdc-e8152bb1c20d.json",
+    "capsuleID": "a3186f9e-e04b-4c90-8cd7-5d79736a22fc",
+    "fonts": {
+      "ja_JP": [
+        "HummingPro-E"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明るい",
+    "entry": "2e140b40-8b8d-417f-b285-62ebb7f3aa31/132d4c42-f180-410d-8b28-e123f4884ae5.json",
+    "capsuleID": "0f369690-35b8-402f-8251-772a9326b977",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ ピグレ",
+    "entry": "2e201aa2-d1af-4124-8f6e-f182f9db68ad/cdd4a62a-c13a-41f9-9cd6-744de4bca955.json",
+    "capsuleID": "fe19e460-23ec-4a0f-ab8c-ecad5c6b74c2",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "リプレイ",
+    "entry": "2ec191d4-053a-49d0-8f1c-3e9a07538ba1/01575d37-a548-41e9-a8b6-f9c6fcb9bd7c.json",
+    "capsuleID": "2424bbfa-ebe4-4357-9b4e-e9225b412f8e",
+    "fonts": {
+      "ja_JP": [
+        "KafuTechnoStd-E"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "可愛い ピンク",
+    "entry": "2f8fb464-d2b3-44dd-ad35-00603459201a/8519f16a-332d-4ed0-a6b3-75d3e04f342f.json",
+    "capsuleID": "975ec637-671a-4fc2-9b94-f366f2c104fe",
+    "fonts": {
+      "ja_JP": [
+        "SeuratCapiePro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGE青",
+    "entry": "31ef0af4-e759-487d-baea-18b74d3085fa/79dae1f5-d11f-4775-8a86-04583e31199e.json",
+    "capsuleID": "93457c86-278b-4d08-9440-a34a96895e21",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 紫",
+    "entry": "321474c3-b777-49c6-b679-9a5ed9850137/38cf8aca-3cf9-43f8-8345-25810869c3fa.json",
+    "capsuleID": "9d2acd30-1bfb-4280-b678-e9ddbc6916df",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怒り寄りの",
+    "entry": "330270bb-fa8a-4b86-9b70-af01ffac060f/5b7b88a6-4f60-400f-9fab-8d821fe425a1.json",
+    "capsuleID": "41f9de75-1531-4b0a-aae6-c16584dcda0a",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Zagou",
+    "entry": "331482e8-f757-4dbf-9969-9facd6f10b48/10ae3097-e301-4545-8ebc-05c347934cc6.json",
+    "capsuleID": "e2f42b07-f499-4508-aac7-4e5af0418384",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ていていENG",
+    "entry": "33372646-c516-40bd-9ede-0af00f6c0d78/2adccadc-7818-4aee-b163-980e9353c641.json",
+    "capsuleID": "c41968d7-7461-4144-a089-2e13825b9661",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "KomikaAxis",
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 グレー",
+    "entry": "33cbb30d-033f-4332-86ef-bbc808da0ae0/4b19ee65-65a2-4a29-bc92-00a519b83bbb.json",
+    "capsuleID": "01ffe1a3-ef0a-4945-b800-6f35ec5fb477",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 紫",
+    "entry": "3613f70c-b84e-4ab0-82db-d8f384044a6f/80bade63-afdc-47a9-9df4-c03f57f71cdd.json",
+    "capsuleID": "67d0ef63-4281-49b7-a633-17d935b1a008",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ らいと",
+    "entry": "37ee1dc8-c9d2-4e3e-a96c-3e011257bf2d/17d911a2-5fc3-4cfa-b350-e4bbed05996d.json",
+    "capsuleID": "2aed1f38-d2a7-4011-b1f1-7675924634ed",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "悲しい明朝２",
+    "entry": "398bc1d4-014b-4522-ad99-418443c744b8/f307e0f5-77c9-4f06-a796-394385dce537.json",
+    "capsuleID": "672ccacf-cc95-47bf-a640-46e7db3df7fe",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 薄赤",
+    "entry": "39af90e2-8d8e-4e23-94b5-55e7f90f63a3/c9a40123-75b8-4dff-ac1e-8cf91a0a4027.json",
+    "capsuleID": "02820d4d-853d-464e-8577-9e5e9dce1a78",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "白枠 赤 シャドウ",
+    "entry": "3b893e5b-b35f-4560-8834-cfc03a9e6d63/e58909f7-916e-4509-b266-d30088c70843.json",
+    "capsuleID": "56194e83-4221-4330-a472-c18dc6a9aa6c",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "沈没船赤",
+    "entry": "3e6449dc-a73d-42a4-b0f4-604cbedd48a7/efe43716-2587-42b9-b647-a34c42315249.json",
+    "capsuleID": "745a75aa-ba0d-4eff-aa01-f4b32399d0bc",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ゴシック 白",
+    "entry": "3f601c42-5d06-4288-8474-a54dcd018047/40880c2b-e1a9-4e42-88a7-861cbef3ce6a.json",
+    "capsuleID": "5434d3ac-7a2c-4b1a-a4a3-b5104496a963",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "らぜるENG",
+    "entry": "3f8e185a-166c-4a1a-ace4-ad37a7aa1dac/7ef5c8a4-5c60-4d51-bed8-0b295c6fc4cb.json",
+    "capsuleID": "ef5ea659-d6b1-432d-907f-825e9df5cab6",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "KomikaAxis",
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_マゼンタ",
+    "entry": "40f0243d-2390-4e35-8168-eab9fdcb295e/0220dd1b-5065-470c-b299-85e1aa7bb003.json",
+    "capsuleID": "d670b69e-d19c-4011-b9b7-eb772c0a9efd",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ふーくんENG",
+    "entry": "416322cc-0d43-4ecf-af13-f59f2f9fc6eb/4560c6a2-96a1-46fc-88d2-48c9fc88e4b7.json",
+    "capsuleID": "aa51e1c9-509b-46ef-861d-963d17e86152",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "KomikaAxis",
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "秘密基地緑黄色",
+    "entry": "417f02a2-8cb0-46ca-b77f-6bb5c4ae00eb/4fcc7e0b-651d-44fc-82e1-1e39e381a8b5.json",
+    "capsuleID": "719d1fe5-afda-4bb4-a837-4ece1f22fa5b",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "左下 くろかね赤黄色",
+    "entry": "47130002-2c5f-473e-a261-62d9f571a04d/91e6adb3-e0f6-4e71-aaf6-a828a860bd4a.json",
+    "capsuleID": "6172a682-a33c-46cb-8a37-9515407b4391",
+    "fonts": {
+      "ja_JP": [
+        "KurokaneStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "喋り 紫",
+    "entry": "472aa496-808c-421f-a3b6-f66cee3d11bf/9e33b39c-c27b-48f6-b54e-41336e6da621.json",
+    "capsuleID": "fc0eccc2-c72e-4918-9290-86a5cac75e9c",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明朝中央白黒",
+    "entry": "478bf913-df5f-4279-a585-20c5d09bba6c/370a9890-13ac-4ff1-8614-484bec371a8e.json",
+    "capsuleID": "5446c7e9-7e0e-45f2-9f19-c9c0b7165fd9",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSerif-ExtraLight"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ホワイトルーム_ピンク",
+    "entry": "47b2eca1-d91e-49e8-a94e-abc89c275e7b/220f1dfb-f78b-4d4d-b375-d7ac7edefc21.json",
+    "capsuleID": "64ed0c8c-a960-47ba-848f-f5ac3b2cba09",
+    "fonts": {
+      "ja_JP": [
+        "Toppan-BunkyuMinchoPr6N-R"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明長奥行下のバー",
+    "entry": "47b8ce00-d135-465f-896d-470edf42ffdb/0ea48d02-7d02-4370-81c5-bf5e65eda3da.json",
+    "capsuleID": "da96368b-0c4c-471c-9693-5f372f0fcb35",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGE かめてぃん",
+    "entry": "482f5185-dc26-4f5e-b203-11c20b5dc3e7/6dc258cc-abb2-4ba7-87fb-14c3fba664c8.json",
+    "capsuleID": "72d02e7f-43bc-4a2a-9907-d35f48380034",
+    "fonts": {
+      "ja_JP": [
+        "NitalagoRuika-06",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "パールキラキラ",
+    "entry": "4834cd14-ea28-4bd2-9cd7-d635ad76a5fb/9307b796-be79-46b0-a8da-cf539a1049e5.json",
+    "capsuleID": "4ae681c2-02c3-484e-b285-bc5b243d93e1",
+    "fonts": {
+      "ja_JP": [
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 オレンジ",
+    "entry": "486acf9a-fa8a-41d5-8b57-9b1ca4b9c3c7/4f76e99b-f30f-4e5b-885d-765a34af6fad.json",
+    "capsuleID": "83276dc6-4539-4e31-ad3e-01907022aac0",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 紫",
+    "entry": "489b8fb8-c60f-4c01-a025-5493e7605128/4408725b-502b-4da9-af6c-ce60672ab488.json",
+    "capsuleID": "b1a55300-c0d3-4b4e-92a6-965c74f72488",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "車の仲での会話",
+    "entry": "49982e15-56f3-4fca-80ca-4abac43278b1/ebea0617-55a3-40a9-8e24-ef1e287defd8.json",
+    "capsuleID": "71c44e4c-11dd-4630-9c73-19c307b46f6b",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "タッキーCH",
+    "entry": "49cfac78-d725-4ca0-9e67-eed3696efca1/110a3a18-316b-4807-a085-9a8c8eb48554.json",
+    "capsuleID": "046c0f65-f139-4829-907e-cdc6ba1143e3",
+    "fonts": {
+      "ja_JP": [
+        "NewCinemaAStd-D",
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ 明朝",
+    "entry": "4b9bb92b-3f62-44a6-bbd3-02d6c14af5eb/f78267e0-af8d-4a49-83ae-8691c8cfe43e.json",
+    "capsuleID": "ef903ae8-c6ee-4cc8-83fc-94cb55a453b2",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "しゅんてゃんテロップアイコン",
+    "entry": "4c6d2c7d-9b7c-4102-98e7-e49d13150bb6/1f814bfa-59fb-48e1-ac8b-b16ae5075010.json",
+    "capsuleID": "c324ee9c-6da0-4648-bce0-62c48a03d13d",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "マティス グレー",
+    "entry": "4ca5b890-5b5b-4573-a529-fd65699cdc6f/18756c5d-142d-409e-8cbc-172198e09289.json",
+    "capsuleID": "d4d2a545-8870-4c1b-9474-60ee9ce96bc4",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "テロップベースゲーム風２",
+    "entry": "4d4d801a-1300-4eb1-b1fe-1bb5452736b0/f163fab4-cc7f-45bd-b372-666e1961dbe6.json",
+    "capsuleID": "a6c7c692-9048-4e53-9611-9d632905b917",
+    "fonts": {
+      "ja_JP": [
+        "DotGothic12Std-M"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "黄色明朝",
+    "entry": "4eba42ac-ede3-405b-a7d7-8d00cd82cb55/d77ff229-b8b4-431a-b5c8-df0666e29245.json",
+    "capsuleID": "aaf391b9-7c9c-4af0-a7dd-ef0df5bfe73d",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "悲しい明朝",
+    "entry": "4ec50f12-4e2b-4f4b-b125-431884a0966e/4749e1af-b52a-47dc-8f55-6b111ef127ea.json",
+    "capsuleID": "495c228c-fe6d-4eed-a0ed-a10d8aad626c",
+    "fonts": {
+      "ja_JP": [
+        "MatisseMinoriPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "タッキー顔無し",
+    "entry": "4fb92bc9-affe-4c4f-b73f-33e05402d950/dfe78408-56c2-4ed9-ba80-e0f21c37a9d1.json",
+    "capsuleID": "a86717f5-65c6-4fb2-b332-b44a4be489a4",
+    "fonts": {
+      "ja_JP": [
+        "NewCinemaAStd-D"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "かいまる",
+    "entry": "50cab676-7ee2-4309-ac31-23b27fb3424e/66030f08-f559-4746-882f-155ddc6d11e5.json",
+    "capsuleID": "352374da-9a96-4ae6-9417-7cc892f4ce4d",
+    "fonts": {
+      "ja_JP": [
+        "UDMarugo_LargePr6N-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "弱い文字 水色",
+    "entry": "51274dd5-1bfb-4ecc-81cf-a6c23e5b2b71/38788e01-0517-4659-b01a-240ebfde81f3.json",
+    "capsuleID": "5e993d14-d322-4596-b0a9-900230ab1a1a",
+    "fonts": {
+      "ja_JP": [
+        "KurokaneStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "らぜる",
+    "entry": "5186a30a-8a77-4578-a9d2-b483657a496e/be012edd-531b-4a7d-98d0-fbd39918d564.json",
+    "capsuleID": "00f9057b-aa4a-436b-8f78-44d118af08d9",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "まいぽり",
+    "entry": "51b66e0a-d400-4305-8eb9-a7c0d0d63bb6/a9e19e35-4a62-4996-b6d7-d0df5d36e0e7.json",
+    "capsuleID": "4dc911cd-d001-4e53-bca2-e80742c97f7e",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "沈没船緑",
+    "entry": "51c666bb-12be-4634-ae94-503fdaea6ede/e2095ee3-8f04-462a-affe-a93b54c09b40.json",
+    "capsuleID": "9f2289db-4da2-4b97-9266-4e6838cd2b80",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン_オレンジ",
+    "entry": "52490cff-768a-416b-8d06-a2b80722a6d2/39b72037-bf5e-496c-8ca7-a4257e5b5c23.json",
+    "capsuleID": "9009b0ca-621c-41a4-8375-a81ac702d11b",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "白透かしテロップ",
+    "entry": "529ec014-8631-4b76-b17d-b9d97edd0fb4/b13b3129-a21e-4c50-be80-c6d31d5d0f61.json",
+    "capsuleID": "b8536541-b6af-40ec-b12f-91c9ec32d08d",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怪しい明朝",
+    "entry": "53df089a-fb43-4f06-9b89-2b0e8d970e4a/b8070061-d8d2-4c21-bfa3-3d2382cf414d.json",
+    "capsuleID": "e72f87b2-1d2b-4298-abbc-0c528e149460",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGEショートStella",
+    "entry": "545378e4-407f-4f46-a734-6f6bec484291/f46b1704-e365-4f85-a3fb-75e1b7e088f2.json",
+    "capsuleID": "06ecfbc6-0ddd-4bfc-b113-dca971b711b9",
+    "fonts": {
+      "ja_JP": [
+        "NitalagoRuika-06",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "爽やか 赤",
+    "entry": "54c2ab29-2ced-4ae1-b3ff-75017fc6971a/02df4ed6-eb25-4807-8368-43f093f52669.json",
+    "capsuleID": "a1cea652-0d22-4005-aaf5-6a4500b43b9a",
+    "fonts": {
+      "ja_JP": [
+        "KozMinPro-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "秘密基地ベガチ",
+    "entry": "55053c86-83fa-4b5a-bae4-e464334d7e95/69674f67-200a-498e-bbf2-be117c2959e6.json",
+    "capsuleID": "19608cf4-34b6-4de9-b8fe-8ffccd8bdaeb",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "歴史的瞬間",
+    "entry": "561b0246-26ba-4186-b09e-e09a1c0449c7/f9268e2b-43f8-47b3-9bdf-a26e54de7e02.json",
+    "capsuleID": "2c3f1686-7756-4a8c-b0b4-5169851c8ee2",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Stella",
+    "entry": "57ede6f6-5be6-454d-84dc-7f507f9bd6ec/44461e3d-1984-4cec-b1aa-a4ce789888ef.json",
+    "capsuleID": "6dd3efca-dfaa-4bec-a584-f2067fc98df1",
+    "fonts": {
+      "ja_JP": [
+        "NitalagoRuika-06",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ キャプテン",
+    "entry": "58a389cf-c6c3-43b2-ad38-70ae4a578c4e/3985c331-014b-44b9-aa5a-42409e2c5d40.json",
+    "capsuleID": "caa80d51-8df3-4cc5-919a-2fe8e1ffcce9",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "水色 薄水色シャドウ",
+    "entry": "59102b08-fd82-4177-be4b-417de62b5ad4/49e5ceba-6dbd-4487-85cc-88b21817cafc.json",
+    "capsuleID": "af58f27c-cf29-4a2b-9f4e-057792afc154",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 赤",
+    "entry": "591219e5-a851-4933-b6a6-4a1bcba8de19/4ee99a9b-3998-4b7b-9401-45a46a5ed320.json",
+    "capsuleID": "15992fa0-01d8-41e9-9acf-8091fb034ef4",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "テロップベースゲーム風２",
+    "entry": "59a2d053-65cf-46df-84b7-8968a23afaa1/f163fab4-cc7f-45bd-b372-666e1961dbe6.json",
+    "capsuleID": "a6c7c692-9048-4e53-9611-9d632905b917",
+    "fonts": {
+      "ja_JP": [
+        "DotGothic12Std-M"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 ピンク",
+    "entry": "5c51367e-3b37-4a59-ab40-ad04e37e0453/36389754-3482-4a9b-b276-b6ba3f624d37.json",
+    "capsuleID": "b676d4c4-c3ca-4c65-9342-1b843e2a111f",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 青",
+    "entry": "5d78fe01-ec00-4c62-b8d9-576d2f62eaa5/4c975540-5ed2-46ac-acc7-222b628d326c.json",
+    "capsuleID": "07579b7e-fa71-47cd-ad9e-11397d731c8f",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "マティス白赤 明るい系",
+    "entry": "60247cdc-99a5-4ef4-a023-402a88447ff8/9a6b40df-ad5d-4b22-b2e2-3f6b949b5f4a.json",
+    "capsuleID": "c18b567e-de40-41c0-b104-5103be34f00a",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "らぜる",
+    "entry": "61b3091a-cb41-4fb7-9dbd-6341cc78281f/547e3eaf-04f6-4f3f-ab29-d8996478b7e4.json",
+    "capsuleID": "0f731870-0d35-48c1-b4ff-1a79a57b06c0",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_青",
+    "entry": "61e2ce03-b3c9-45d5-b242-a513302b5a77/d9e526cc-3634-4aeb-a7bb-1c553c435162.json",
+    "capsuleID": "9624bcdb-2594-4d46-9b91-bf02e9a20110",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGEショートかめてぃん",
+    "entry": "6309cbf4-9499-49ed-bd84-c008d03c59ab/0026d0b2-bd32-45e4-834c-af478d9b4b0a.json",
+    "capsuleID": "20ceb316-8dbe-4781-9501-025ed64bc2ae",
+    "fonts": {
+      "ja_JP": [
+        "NitalagoRuika-06",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ついに・・・！",
+    "entry": "63c6217a-40ad-4f29-8f41-d34dbc46c755/c23a1ce1-84ea-4cdb-be4d-4105e86e116e.json",
+    "capsuleID": "5cc1f8e0-a7c8-4f54-b343-bd0014da90ee",
+    "fonts": {
+      "ja_JP": []
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "不合格",
+    "entry": "6624f19f-eef6-45fc-afd7-a93ba6cdb87c/aebcde5a-033e-4d6a-8ad4-d4e46f234697.json",
+    "capsuleID": "d869c708-e133-4d3e-bd6c-737febe15bd8",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGEテロップベース",
+    "entry": "663339fd-91dc-4cfb-903c-5bea6b7767e7/49bc80df-c711-451d-83cc-b06626df8400.json",
+    "capsuleID": "c0d84ee0-2663-4d79-b902-18cde62a2eea",
+    "fonts": {
+      "ja_JP": [
+        "KurokaneStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "優しいオレンジグラ",
+    "entry": "67a37922-b73d-4d30-8faf-8b2ca90a662e/50950e18-6f80-46c2-8b3c-039718d77c9a.json",
+    "capsuleID": "d23ee3a5-fc4b-4ee7-800b-d4d09ee6bde9",
+    "fonts": {
+      "ja_JP": [
+        "SeuratCapiePro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "場所テロップ",
+    "entry": "680fc0a2-1370-4e55-a143-d29f1a63bd76/11e4c8ef-4b6e-4bbf-8c89-7e87e712ab92.json",
+    "capsuleID": "fbf5befd-1747-46aa-9d42-48ef6c218e7a",
+    "fonts": {
+      "ja_JP": [
+        "RampartStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "赤グラデ 緑枠",
+    "entry": "6898e6f0-9fb7-4dca-bca9-9753c43f189c/bb4b881d-bce2-4082-b09a-9d3f01c48e9a.json",
+    "capsuleID": "8932774e-be3a-4807-b33a-ad324b1d3dae",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "丸ゴシック赤",
+    "entry": "69e5c6c5-1002-4534-b0b5-f0d2a26be0a2/888ea901-abf8-435a-8783-decc5a1a1a00.json",
+    "capsuleID": "21188e13-d254-4295-a971-e0d8e62b15ab",
+    "fonts": {
+      "ja_JP": [
+        "SeuratProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明朝ドロップシャドウ飛び出し",
+    "entry": "6a63c7cd-e8cc-4445-98c2-084dce37f879/bf509365-c903-4b71-ab42-a0257fe345b2.json",
+    "capsuleID": "1dfdcef5-2763-418a-a31c-e4ca3a5ce643",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "CB",
+    "entry": "6ac8d162-0124-495b-bd71-31f403d35ec9/fb7fec4f-974f-48c0-9619-b62e0be8f885.json",
+    "capsuleID": "08c1b152-cd09-422a-99ed-6a21b616a206",
+    "fonts": {
+      "ja_JP": [
+        "UDMarugo_LargePr6N-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ ジェームズ",
+    "entry": "6d592969-48c5-4c41-822b-01bed93329d5/7d0fd770-746b-40c1-86e0-a0dcf84df6d4.json",
+    "capsuleID": "292a2a5e-a0c4-45cc-8f6b-380a47502b65",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_ピンク",
+    "entry": "6f410c3a-6ee9-47a5-9352-bee598d41f28/65ce1f53-eb1e-4785-9d1a-e2ec0c783e5b.json",
+    "capsuleID": "527e1b01-c611-4773-aa4b-9ee8287d6e7e",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_グレー",
+    "entry": "704436cc-9d25-4dd8-934d-d2c1d74764c1/22cb8a5d-9dac-41c9-a510-0eb8b2e30897.json",
+    "capsuleID": "4d966de9-5593-444f-9037-1df36df9af17",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "真ん中",
+    "entry": "7077f85b-9bec-4dcf-ad80-1da3c5496c4b/b2f245a2-7a5f-431c-9b04-df1b3870a778.json",
+    "capsuleID": "a2b40154-eb00-4173-b444-45390de61658",
+    "fonts": {
+      "ja_JP": [
+        "ChiaroStd-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "喋り 水色",
+    "entry": "707bcd67-36ff-4775-8b1a-d54abea9d161/7f340b75-f305-4494-a083-81387dc512f4.json",
+    "capsuleID": "9dbf942e-48e4-4524-9a4d-c88336b14697",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "秘密基地オレンジ",
+    "entry": "710cf58a-3d77-40d7-9544-282523711da2/764949c9-45d7-4b8f-836e-87b2374ddb20.json",
+    "capsuleID": "1e97d274-1dfa-49b0-87cf-7d39e171db3d",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ゴシック黒白",
+    "entry": "71f828ab-4d27-4b8d-a725-6fd4af2f7af6/ecc99a73-5197-4afc-a352-8b21ce7aee60.json",
+    "capsuleID": "78368723-8409-45d8-a57e-c751446ec4a0",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_ピンク",
+    "entry": "724e0055-90fb-42ac-acd5-5385a7a12d85/65ce1f53-eb1e-4785-9d1a-e2ec0c783e5b.json",
+    "capsuleID": "527e1b01-c611-4773-aa4b-9ee8287d6e7e",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "喋り マゼンタ",
+    "entry": "75c53d81-04af-4ca2-9a65-5d10e32d0453/6f3f25a0-992d-4bda-a0ed-c91c37b0fc43.json",
+    "capsuleID": "2dfb5888-605e-4202-ae38-4b02ac09f806",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGE​ らいと",
+    "entry": "76fa5c15-576c-4e7f-affd-4068c8d9df8c/d1ecbeaa-0616-435f-bd19-81d56da32a33.json",
+    "capsuleID": "3f9e8c6e-fc5e-4c29-b364-d5c83b420d0f",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 マゼンタ",
+    "entry": "791daa38-4c6a-44a5-84e4-06dc48c24225/4b4d615e-3401-4c67-9547-481e23883550.json",
+    "capsuleID": "697878d1-27ec-4992-8872-cc6706731234",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "グラデーション 白黄色シャドウ",
+    "entry": "79bc070a-8879-43c6-8fc7-ccc79d76c783/248b2bb0-265e-474d-8b98-948a2ef52736.json",
+    "capsuleID": "9acd548b-4a49-4590-aaa9-fd3b8fab5eeb",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "くろかね 青水色",
+    "entry": "7cccfae0-00f0-4c77-a4ed-d8eb393e2922/8386004e-33bd-49b2-affe-5678c6ed4532.json",
+    "capsuleID": "26051582-c607-4ea9-bb88-9c5247b70c0d",
+    "fonts": {
+      "ja_JP": [
+        "KurokaneStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ かめてぃん",
+    "entry": "7e02d16e-75da-45b6-973a-3b4c8286d60e/6f5dafdc-09f6-49e5-a4cd-7a46afe828de.json",
+    "capsuleID": "0d8cb74a-c1fd-40b5-b0c0-eea0cd6f49ec",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "黒ボックス",
+    "entry": "7f24d1eb-5b52-4402-a2cf-7fb9a6a62655/a4ea4765-f69e-44b1-95bc-598edd328e6b.json",
+    "capsuleID": "12fe7d2c-eb48-4c56-8117-28d6e8c0e816",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明朝 オレ黄色赤",
+    "entry": "8083acb0-8394-4a7d-b732-6ccda7652d97/7bca0824-aab8-45bf-b495-45d042681231.json",
+    "capsuleID": "98eac18a-a991-4da6-a1d1-f4cf9e6d4fe7",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "喋り ピンク",
+    "entry": "81b4c959-cf85-4ddd-9ebe-f91b0c6ce0a1/a2c7b509-cce5-45c3-8166-11345648811c.json",
+    "capsuleID": "14126696-8198-4b62-8e9a-5fcad407f4b7",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ざえもんですよ",
+    "entry": "81fb643f-b533-4f72-9eef-7998a027f998/7e7d174d-b053-4efe-b534-76ad81188fb7.json",
+    "capsuleID": "f3510340-0f65-46dc-bac6-cabd49f1f27a",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-D",
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "左下横伸び",
+    "entry": "8281691e-8208-4695-a554-d9c5c8ff83fc/4ac536df-3661-43c9-aac7-534088f6a07c.json",
+    "capsuleID": "8b7525ad-32ea-4148-9e15-b8609f00d880",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "紫黒グラデーション",
+    "entry": "828fffcb-290d-425f-8ef2-c25218a85921/598763ed-af08-4f34-a136-41ad20946e12.json",
+    "capsuleID": "5a7925b9-7d0f-4b71-9567-e4516b289297",
+    "fonts": {
+      "ja_JP": [
+        "HoureiStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "秘密基地水色",
+    "entry": "835e1581-e073-4ad5-bc04-85fec31fd700/4cd020bd-00f4-4c14-89ee-37bd6395c8c5.json",
+    "capsuleID": "6a5208dd-32ed-43ae-a6fd-13dc4191ca53",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "説明テロップベース",
+    "entry": "84dcc259-1a3d-484c-8f29-206dcf17a14e/e10d5792-0c7b-4050-8228-3cf9df5c5a32.json",
+    "capsuleID": "0b2a4ef8-08de-47cf-bd2c-54eb8fdc9c6b",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB",
+        "RodinProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_黄色",
+    "entry": "8551f187-31e5-4bcf-bfcd-897b75159950/16689912-fedd-48be-9611-a8b23e53d83f.json",
+    "capsuleID": "2d40496e-6cc5-46e3-8ca6-946329b37700",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ていてい",
+    "entry": "86fe68b4-99f6-48ac-b58f-43bf6f917957/a055d77e-66a7-4a93-b657-294c1dcfc6c9.json",
+    "capsuleID": "b5d7be63-99b9-4f68-93b1-1312ca45b1ad",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "説明中央 黄色",
+    "entry": "88393a79-e2dc-4de4-b9e6-6700dd35d497/8ecb9986-92e9-4d57-9a16-40109fffb6fa.json",
+    "capsuleID": "3cbc8f2c-6b59-4be4-9893-0f9f5edafea4",
+    "fonts": {
+      "ja_JP": [
+        "YurukaStd-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "中央赤 明朝",
+    "entry": "88d17019-1b84-4996-b789-e87be3af98ab/fc7449d2-2f02-45d4-bc73-ca756b02e8c9.json",
+    "capsuleID": "91955895-4fa2-44b7-a9ee-622945de8f5e",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_ざごう",
+    "entry": "89b7a5fc-aa7d-4c4d-a31e-62a10583788f/f62b84dd-e6bd-4607-89f6-83c4d7abdacc.json",
+    "capsuleID": "0dedab46-2943-4f62-a7ab-8c1de5de2f88",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "LODSTK",
+    "entry": "8c9a6e47-89af-4db1-8616-ff7bcd38d8c7/093d9c33-44d1-401f-bb5b-3f61592a8e28.json",
+    "capsuleID": "51b8f660-9e2c-4ea3-8c5c-18b2ac4edb48",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 マゼンタ",
+    "entry": "8d77a1c8-6ef2-4cfb-a21e-db05ac26205c/2380ae67-63fa-416b-a478-588c79ae16fb.json",
+    "capsuleID": "758bcb2a-9899-4fb9-a316-30a699fa7421",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "意外な正体",
+    "entry": "8f5aa997-23f1-4ece-95db-ae113bc76f12/040aa1e6-6aba-4803-92e3-f4320d14f547.json",
+    "capsuleID": "5905381f-290e-4615-a960-a79665844e8f",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 茶色",
+    "entry": "8fd4a3db-a9c1-48ca-aacb-6165a110c170/f4816273-c77d-4694-ac0c-53617b41e11a.json",
+    "capsuleID": "e2b2a4f0-7314-44aa-9352-79b39be963d6",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_コラックス",
+    "entry": "8fdf9726-cef9-466c-a089-4e22d92f796b/caa01a22-135b-42a6-ab47-b2fc6927579a.json",
+    "capsuleID": "acd2ebf2-f9bc-41ba-902e-5e1578dfde42",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明るい 黄色",
+    "entry": "90505eaa-ebee-4313-b2ac-bd96502673ee/a0b04eb1-e337-41b4-b700-86ab81c28253.json",
+    "capsuleID": "7035ecdf-9010-47e8-b9f0-73e66b84b17c",
+    "fonts": {
+      "ja_JP": [
+        "SeuratCapiePro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "↓じわじわ",
+    "entry": "90c6fc91-d58b-4bd2-9d00-eb9eb0313b62/162403b8-7a7b-4811-a2c3-6bd12e927979.json",
+    "capsuleID": "339b0184-7545-47e0-9e96-5465cb06b09f",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSerif-Medium"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 ピンク",
+    "entry": "91501a90-98e9-4cef-b37b-625bfbda33f3/b1a4bbe6-ab0a-441a-8453-70365cb185d3.json",
+    "capsuleID": "ac81b5e0-031e-4d3c-a9b8-0a7265916f5e",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン怪盗団",
+    "entry": "920a5b12-161a-43b2-964a-ff7aa50df9b1/0f2d8ba4-500f-4bef-8236-b2e2c246f3b9.json",
+    "capsuleID": "9941c21b-44d2-4e52-a3e7-d20c477c2dd8",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_青",
+    "entry": "9212e19e-8302-4858-8b5c-71b614b72c99/fc2f691f-545b-4ea2-9cef-c579d6b3fffd.json",
+    "capsuleID": "47f2b503-641b-4718-aa9f-9f07f0e14938",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ざえもん 口語",
+    "entry": "93de48c7-fb51-4276-a54e-509d671f7db4/d77a592e-3c7c-4e91-bcb3-0228f10cca2e.json",
+    "capsuleID": "7011e5e9-a38e-4188-8628-783360865643",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "左下補足テロップ",
+    "entry": "954012d1-c798-459a-b76a-7721e3d48cb6/fde029e1-0f0c-494e-8319-b58ef010405a.json",
+    "capsuleID": "e1584f33-746a-4455-a9cf-48ff7b8f6951",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSerif-Medium"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 黄色",
+    "entry": "958e4504-baf6-4273-865a-a1b8f27e2d7a/da8c60a5-2ae7-4623-b73e-d861f8b2be47.json",
+    "capsuleID": "7a991c12-4065-409e-8efc-543f24dc4def",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "左下 明朝白",
+    "entry": "95af4e20-6604-4db8-855a-0bc1033644e3/3b38d6a5-37cd-446f-993a-a7daebe303ce.json",
+    "capsuleID": "711926a3-2441-44cf-805b-7ba1b16195eb",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSerif-Medium"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "青赤真ん中衝撃",
+    "entry": "96202119-1bfe-4b61-bfd9-eb249f5b2b27/321b9ba5-d8bf-4c46-8b5c-6836ee87a250.json",
+    "capsuleID": "a6189b2d-bd95-4bba-98e7-9b7e184640ef",
+    "fonts": {
+      "ja_JP": []
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "爽やか",
+    "entry": "9733f549-5ca2-4cd0-952f-816556f029d1/77899a16-c6b5-4cca-91ab-2f9cb9d56fa8.json",
+    "capsuleID": "9f95ab0d-9606-4513-99b1-69878d0d0164",
+    "fonts": {
+      "ja_JP": [
+        "KozMinPro-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 オレンジ",
+    "entry": "98405f33-b452-40ee-97d8-5949e8bc00a9/2203f3b2-82ee-4c14-a109-78cb9e2d9d5f.json",
+    "capsuleID": "dbdd857c-824f-461e-ae93-07304f2beb30",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "お金",
+    "entry": "99863ef7-f550-4d37-9563-edb1d15bbfa5/e5ab5295-3918-41a3-9128-e76c581ce409.json",
+    "capsuleID": "988ae2d1-8b72-4c84-966e-d05169735e09",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_ベガポがママ",
+    "entry": "99b34140-b411-4dc0-bc08-cef549216bc0/7a7b6f3a-cfd8-4dd7-ad7a-ab24deb1849e.json",
+    "capsuleID": "d41b59e2-9053-4139-9225-d0fb1f21c40c",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeProN-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 緑",
+    "entry": "9b74a5bc-66ce-4640-979e-d030b1ada1af/6d5b4c41-001b-431f-b889-1609a7e7e098.json",
+    "capsuleID": "d3e31557-7167-4b8f-93ea-fac4b8df7a0b",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": null,
+    "entry": "9c1088e8-bc8a-40fd-8d53-657e0a086a7d/164012e7-7760-46da-80b2-77f67f33d491.json",
+    "capsuleID": null,
+    "fonts": {},
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "みるく",
+    "entry": "9c535546-ab1f-40e1-9a4e-ae2012a67cef/c36d5dee-7245-45c0-b559-d000af961501.json",
+    "capsuleID": "f61c4cce-a127-4405-a7ee-d4539878fcfa",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ テロップボックス",
+    "entry": "9c7c03a2-d75d-404a-88df-480566e7f652/fcab2f59-09b4-4888-a7c8-4d2aaf2ae368.json",
+    "capsuleID": "b5dbfb57-b060-4fbe-9171-1181f81a73a9",
+    "fonts": {
+      "ja_JP": [
+        "KakureiStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怒りパート２",
+    "entry": "9dead79d-4525-445f-9fe1-b436458d374b/9bd6e918-d53d-4ef3-9738-e6a27b5aa6da.json",
+    "capsuleID": "1fe74377-6c13-408e-b913-d9e0b40856e9",
+    "fonts": {
+      "ja_JP": [
+        "ReggaeOne-Regular"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "沈没船紫",
+    "entry": "9e85671d-a9cf-4aab-8e99-a306494c0113/4a49b067-7cba-4485-b100-3d6c4169b5a9.json",
+    "capsuleID": "a1d4e8e7-921e-4003-89ca-96569de19f74",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Daydus",
+    "entry": "9f85ad79-7e7d-48e3-a0a6-19859b7a9b42/cd11f933-e3cb-4bef-b12d-9353f078d093.json",
+    "capsuleID": "342e1ed1-5672-4571-9dd7-e52efae7f4b7",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Stain",
+    "entry": "9f9a0795-3c7e-46e1-aa17-782892bc386a/b8d4a222-6b2d-47af-b3fd-8ae14c1a0d0d.json",
+    "capsuleID": "d9b02488-e9d3-4c26-a7af-427937ba6735",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン_黄色口語",
+    "entry": "9fbcbd1c-e5a0-4933-97f1-94737504e505/884662dc-afe6-4ffa-9d60-494960ea0c00.json",
+    "capsuleID": "28be2c4c-bb6f-4771-8aaa-01303eacbc83",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怒り明朝黄色",
+    "entry": "9fe8ac58-b967-4f8c-8d07-4f6ad2e93655/5a48dd35-9f9a-478f-903c-5a9a3eb1ef40.json",
+    "capsuleID": "4ca146e2-0389-424f-a86f-e40eab4c35b3",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ていてい",
+    "entry": "a01f2a52-5248-47a9-ad5c-61df4236f836/a055d77e-66a7-4a93-b657-294c1dcfc6c9.json",
+    "capsuleID": "b5d7be63-99b9-4f68-93b1-1312ca45b1ad",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ふーくん",
+    "entry": "a060d27d-ec69-4895-abb5-d70e9bd0b216/433a1450-5e62-43e5-95f1-510e932f7aed.json",
+    "capsuleID": "58bdeeba-5924-4e8b-b3b9-19eaf0b83cec",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025赤",
+    "entry": "a066e201-552d-4a7f-a3b7-9f76ae926783/db9ec65d-390d-45ae-bd8e-61cbfd018d1d.json",
+    "capsuleID": "92fa4c88-415d-4d7e-9f9d-4a01e6a38ac1",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ゼンマール沖縄旅行カメラ外",
+    "entry": "a0ec514e-9bed-4859-bab0-2b046f9f42e8/f4db628e-24a3-4c3d-ac74-5e1fb7955638.json",
+    "capsuleID": "29b48cc0-3602-4f4f-a7f1-b0f5f53aa562",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "グレー明朝 緊迫",
+    "entry": "a18d13b6-addd-4b59-87f6-d923c3f64c71/352d1dda-8405-483d-91ec-94c25654bd54.json",
+    "capsuleID": "00504d2e-1970-46ed-89d9-92605b440a23",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGE Unger",
+    "entry": "a1d420f8-4e4b-4ce5-b527-076307cb8d4a/95473a70-d3ac-40d6-ab66-100edbae7860.json",
+    "capsuleID": "0b66cb99-bec3-4d2a-a2b6-c991524b64c2",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "may4 x",
+    "entry": "a2045b31-52d1-4adb-9aac-ff86b0184a58/c426e6ae-d2b9-444a-aa9d-a1426b9292c7.json",
+    "capsuleID": "b9d8e974-2e6a-469b-b105-2caadc2bcde0",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ぶゅりる口語",
+    "entry": "a420055e-76b2-49c8-b5b6-32777ca0df33/fff224ff-4d60-4412-94a9-5c209f074d1e.json",
+    "capsuleID": "abe98c1a-13f3-4375-b787-5ab922062820",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGE かめてぃん",
+    "entry": "a4570e18-623a-4311-882c-16d44808738c/aee9aac7-504e-417c-b139-02e78fe265dd.json",
+    "capsuleID": "cac9d567-e04a-489e-aac9-4a7c29767a64",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "秘密基地 黄色",
+    "entry": "a5fc8f43-d09b-42ce-9fcd-dccf262ddfd9/d37b01b8-6394-4bcf-b563-056fa44aa406.json",
+    "capsuleID": "5e3ce6bf-098c-438f-80c7-b4a06c83b5f5",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "白赤明朝キラキラ",
+    "entry": "a6587f32-a5b6-4120-b21a-b7b7cba70202/4934aeaa-5b14-427c-8fca-36d7f1f84041.json",
+    "capsuleID": "4ef232f7-499e-4bd7-ad22-a002d5b8a01e",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "赤グラデーション明るい",
+    "entry": "a689ce51-0f81-49f1-95a3-c9123d3c0b5d/733bdd79-823a-4d16-a937-e11119cbed0b.json",
+    "capsuleID": "4a637f41-8822-4b3d-9dd2-c75e009633e8",
+    "fonts": {
+      "ja_JP": []
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怒り明朝",
+    "entry": "a74e8398-75b6-433c-a46b-b38e5297b99e/720dcb8d-68be-4609-a8bc-87701336d680.json",
+    "capsuleID": "afaa908a-fc66-4169-9a03-5ec7615c259c",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ホワイトルーム ねろ",
+    "entry": "a864251f-a956-4f37-93d3-6bb569977194/93895e6d-673f-44c1-9fbf-901d851513a2.json",
+    "capsuleID": "4bc5d575-02ee-41d2-a526-c6d6dae0a994",
+    "fonts": {
+      "ja_JP": [
+        "Toppan-BunkyuMinchoPr6N-R"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン_水色口語",
+    "entry": "a99f3562-8b66-43b2-b7d1-7341d4e9f251/3987c9a5-614e-472e-8544-ac61f69f64b8.json",
+    "capsuleID": "d3a8301f-2dc2-47d4-8a72-1d45b610893f",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "行ってQテロップ",
+    "entry": "ab38c11d-488e-4216-99f6-5aaf65b1f81e/18490740-9917-4c8e-9e1d-eb22f13615b4.json",
+    "capsuleID": "7ae66007-1535-4143-880a-422083ba949f",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "許さない",
+    "entry": "ab9041c5-289f-4775-9871-840e374ae5ac/2ba9a337-f7ef-47ec-8bc6-245e89a92556.json",
+    "capsuleID": "f2e81796-71ad-41ef-b437-7a07497f144d",
+    "fonts": {
+      "ja_JP": [
+        "FOTKsoGoryuNew"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "赤色グラデーション明朝",
+    "entry": "ac3ef5e4-a154-4323-9363-b2185317d44c/4dd4fc19-08aa-462f-98af-d1b13f6aab17.json",
+    "capsuleID": "da229f28-2a0a-4b0e-9c40-3d372bcd4b58",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怪しいミステリ",
+    "entry": "ad5ed7af-1e01-4b19-8730-8c3701d59359/0d86cdfb-cfba-42ea-a8fc-19b746acf716.json",
+    "capsuleID": "1f5dd6bc-a9ee-413d-917d-29c6d6619483",
+    "fonts": {
+      "ja_JP": [
+        "MysteryStd-DB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "千葉沖縄テロップベース",
+    "entry": "ad75cae5-8346-4875-a6bc-a05e17a86079/6b01f34f-beec-4a21-b8fb-ad8606b8faca.json",
+    "capsuleID": "bd609873-11c0-4cfa-9e63-9a04e5727a62",
+    "fonts": {
+      "ja_JP": [
+        "UDMarugo_LargePr6N-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "中央黄色",
+    "entry": "adb29bf2-19ab-45e6-96d1-27dc92c8a81f/fdfd7645-66dc-4ebb-8274-6764b88a7d54.json",
+    "capsuleID": "6b1e5289-4e41-451d-92e1-1e7415d98b38",
+    "fonts": {
+      "ja_JP": [
+        "YurukaStd-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "みにぴよ",
+    "entry": "ae416ac5-caa7-4845-8e2d-6924a3d78372/fe2b8a80-8c17-4631-a61f-de434ed45689.json",
+    "capsuleID": "4051fb64-0407-4be0-8142-743a8a25c76c",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ Unger",
+    "entry": "af259cc6-cbf9-4a24-a64f-10c743f7647b/bf37e17c-2a9b-4347-8062-aa5416ec1512.json",
+    "capsuleID": "59046503-0bf1-4608-92bc-296b353197a9",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "真面目 青",
+    "entry": "afe462e2-15a0-4d0c-98e9-b3216cd64ede/ad72bb0e-e3ea-4f17-ae14-efb23c414037.json",
+    "capsuleID": "30361007-0942-4b04-85f1-ce0919bda23d",
+    "fonts": {
+      "ja_JP": [
+        "CezannePro-M"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "数分前の出来事",
+    "entry": "b0fdb96b-b09b-4e11-9a76-4827125aabcb/6806ba2a-6ed2-49c3-be7d-f378f7d74820.json",
+    "capsuleID": "e983fe19-ae16-48fb-a1db-ab00bdcae6de",
+    "fonts": {
+      "ja_JP": [
+        "NewCinemaAStd-D"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン_ピンク口語",
+    "entry": "b1618865-43da-4674-a29b-181f22ed7e7e/e2e67a8a-d30e-4185-b9dd-6b200bc21bca.json",
+    "capsuleID": "26bd443c-1ea2-4450-bcda-a1ff6d9f7dd4",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怒り２",
+    "entry": "b2585d20-459a-4162-a65d-ff24e1ce7cbb/7de04463-8e3c-4fb2-87d7-b142e0855ef0.json",
+    "capsuleID": "43252776-4258-4f60-be7a-853aabdefbb2",
+    "fonts": {
+      "ja_JP": [
+        "PopFuryStd-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_べガチ",
+    "entry": "b34a5997-eb53-47ed-ab7f-a27d927a5146/076d4c45-0ed0-44da-ae76-6f96fd680f1c.json",
+    "capsuleID": "ddd138e1-958c-4218-a31c-89db2a3acd85",
+    "fonts": {
+      "ja_JP": [
+        "KurokaneStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "沈没船オレンジ",
+    "entry": "b3a1be5c-478d-423b-86c8-f888d95889ab/8dc45e73-c737-42d6-963c-73e108b5fb8f.json",
+    "capsuleID": "0ad0df17-9f94-4323-97a9-3da39bfa1673",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "真ん中場所時間",
+    "entry": "b3f3e0e1-6832-4e25-880a-5e80690ab6c2/ce91811d-855d-4776-8070-67aa006caf77.json",
+    "capsuleID": "397c8fee-9b84-4624-a640-ea097e4a196b",
+    "fonts": {
+      "ja_JP": [
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "怒り",
+    "entry": "b468af2b-b2c8-4590-9fb1-d5568fb09f3b/1c15dbc0-233e-40ae-973c-f2dc2ead29ae.json",
+    "capsuleID": "26f28d0e-6a33-461d-80f8-08caf6456d33",
+    "fonts": {
+      "ja_JP": [
+        "ReggaeOne-Regular"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 赤",
+    "entry": "b5baea1f-d9e1-4a81-adcb-808c738eac4d/cb3780f0-b890-45b2-8887-255c7b4d131b.json",
+    "capsuleID": "8258cc21-1de6-46f6-8773-07f91732c4ff",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "黄色グラデーション",
+    "entry": "b605faf6-8227-4ae6-afc0-1c5857441c2e/78f8b018-beab-4ca5-afe0-29e1a7032337.json",
+    "capsuleID": "8554ba79-9b84-46cd-a026-da1e3a3d5ee5",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ ゼンマール",
+    "entry": "b618b47f-7226-47de-82ef-d9c8c143914f/35a8c901-8344-4e9f-92f3-7fc51dc5fcce.json",
+    "capsuleID": "19854f79-55e3-4f9e-ac53-82e4b2714b30",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ よんえー",
+    "entry": "b69303b9-a1ab-43c7-b84d-ef86fcf9bb5f/142cb83b-e9ca-46ec-a9c7-917ce4ffec8a.json",
+    "capsuleID": "27d6cc6d-417e-47d4-a7bd-a90095c69287",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "虹色テロップ",
+    "entry": "b7904c17-ad0f-4101-8a62-52215d197a46/166adffe-c849-41fb-b6b3-94c5ad27a975.json",
+    "capsuleID": "6093109f-41a7-4bf4-a031-f23413b953ed",
+    "fonts": {
+      "ja_JP": [
+        "RowdyStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 薄水色",
+    "entry": "b809dab5-9870-4445-a212-ff17a21f7806/3436f2a9-8cfc-4c61-8e8b-2bd2205d89f4.json",
+    "capsuleID": "fbff6431-b747-4296-9173-fcddfd0d72a4",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "沈没船青",
+    "entry": "b8824e06-4f9d-4bcf-931b-23613f6edd7f/6d6691b5-aaa6-4b56-9353-43cab05ba128.json",
+    "capsuleID": "30b900b9-d679-4e21-bafd-5693c92d8b55",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "proam",
+    "entry": "b8ef63cf-a006-431e-a3af-84a5667488ea/5854086a-7488-45c2-a0cb-a270d5a8a65c.json",
+    "capsuleID": "da1186c3-1f0b-4458-aaa9-f0712371bd24",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_はやくねろ",
+    "entry": "b8f649b5-7409-4d14-bac6-7a5a34fd0d19/e7f4c3bd-46fd-4354-8e4f-250cdb0b75c8.json",
+    "capsuleID": "d4463c9e-ac1e-4075-9b50-8e9b4a70c318",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ ゆーるか",
+    "entry": "b97e6830-d06e-4afc-833d-43dd22466611/f856cd33-8809-4d8d-8b80-0dbba0d303d8.json",
+    "capsuleID": "35461de7-041c-4f6e-a876-447fb892fe26",
+    "fonts": {
+      "ja_JP": [
+        "YurukaStd-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明朝 紫赤",
+    "entry": "bbe26053-2aba-4334-b1a4-9ef96bf97e6e/c4c11eef-f1e2-41df-ae4a-51c6adc429bd.json",
+    "capsuleID": "163cd331-161d-4d6c-baa5-d93f026c1bdf",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン沖縄旅行カメラ外",
+    "entry": "bbf43bb9-bfc9-432e-97e7-8e727b56dd2e/d8eeb3ea-b5af-46e6-83ed-0904b4a21b02.json",
+    "capsuleID": "bf84743d-4d01-407a-9c45-8c42e9f7209a",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "タッキーCH",
+    "entry": "bcb16990-a9eb-485f-ab3a-8937ce82a37a/110a3a18-316b-4807-a085-9a8c8eb48554.json",
+    "capsuleID": "046c0f65-f139-4829-907e-cdc6ba1143e3",
+    "fonts": {
+      "ja_JP": [
+        "NewCinemaAStd-D",
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "沈没船ピンク",
+    "entry": "bde7c253-4b1a-468d-bf6c-ca974bc7647d/227a4b50-46eb-4e97-adab-1ac3bd88da19.json",
+    "capsuleID": "ac6349e7-eb83-47fb-97a5-03dc0f95dddf",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "縦パール",
+    "entry": "bdf859a7-f0e3-4441-8776-d0e7121ffc81/6c8425e2-1ab6-42b2-8a73-a79998ba2b8a.json",
+    "capsuleID": "ff0dfd39-9d88-4367-947e-9b55b8f009c7",
+    "fonts": {
+      "ja_JP": [
+        "PearlStd-L",
+        "SourceHanSerif-ExtraLight"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテンかめら外",
+    "entry": "bf8a7179-dbd2-404e-8860-9f2fbc103349/d7d66dd2-dcb3-4a4a-b815-47e7f0c808e1.json",
+    "capsuleID": "f030e92d-e154-4a07-ae9b-855e1ffd2472",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "白テキスト",
+    "entry": "c0532883-d0f2-4445-a314-f0d9c49301b4/d37c8e0c-4036-4108-ad8d-806e72b723ac.json",
+    "capsuleID": "84f63848-2d04-4476-8dbc-816f319b87c6",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "テロップベースゲーム風１",
+    "entry": "c1506cbf-f9f1-4292-84a5-601698452803/5962c59e-851e-4b13-abd6-aeafab5eeea4.json",
+    "capsuleID": "70f0e969-c116-4a85-a46a-e99150b4b568",
+    "fonts": {
+      "ja_JP": [
+        "DotGothic12Std-M"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "真面目 緑",
+    "entry": "c20dfc3a-f649-4e48-9f1a-89aff1425a8a/3201bb00-08aa-4344-b013-389145814b3a.json",
+    "capsuleID": "17283347-2561-4086-8f7e-5ef5e36ae595",
+    "fonts": {
+      "ja_JP": [
+        "CezannePro-M"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "らいと",
+    "entry": "c4409bbe-bcd4-4b8c-b556-7b5de141d8d3/9c07b905-2cd7-4dcc-853e-4dab25992aaf.json",
+    "capsuleID": "c3283af3-02f2-469a-be91-4cf832fe5d52",
+    "fonts": {
+      "ja_JP": [
+        "KafuTechnoStd-E",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "左下 テキストボックス水色",
+    "entry": "c4695841-b79d-4341-ab50-763ea7c7e60d/1c7b57b4-0b76-43e1-8b46-8f2e5a615494.json",
+    "capsuleID": "f65bbcd0-30ac-404c-8f76-cc898b9a9232",
+    "fonts": {
+      "ja_JP": [
+        "KurokaneStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": " 真面目 紫",
+    "entry": "c5986eef-c992-4dcd-b778-52e66edae673/28eb7a38-72c1-4cea-8a33-56bf154926f9.json",
+    "capsuleID": "485e6209-bb68-42a8-923c-5e2c0be83610",
+    "fonts": {
+      "ja_JP": [
+        "CezannePro-M"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EPICさん",
+    "entry": "c623432c-b8b7-4c73-a42a-2de562a65b87/3964b221-fddf-44db-b691-bbb9c17923f0.json",
+    "capsuleID": "cfc8cfb2-f30c-4304-bc88-fb0306fba224",
+    "fonts": {
+      "ja_JP": [
+        "NewCinemaAStd-D"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 黄色",
+    "entry": "c692dc9f-4c54-4c7b-b1dd-ae23b0871952/f24ec471-6e19-4ecf-99c4-24b0157fc35a.json",
+    "capsuleID": "91b8db49-5753-4546-b046-52d417e9a654",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 水色",
+    "entry": "c7e7b5ac-5da5-488e-8f32-0aa92d352f76/8f34dbf8-1d07-4d6e-ae38-46319acd966c.json",
+    "capsuleID": "1d967a15-efb2-453a-bc04-73e92574e1cc",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン_緑口語",
+    "entry": "c8404f27-7473-432f-bf98-9149114b702f/7f30e1a6-07b5-4ec6-98ae-027f69dd921a.json",
+    "capsuleID": "e6e93b28-1b5e-41af-b376-4ad3fa48e86f",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "店員さんテロップ",
+    "entry": "c8ac6dc7-9596-4391-a582-9827b89f825c/4e647534-ee8b-49e3-81ec-9e9d6a357e6a.json",
+    "capsuleID": "87489545-aebc-475e-9b9b-e88cc7dc5d07",
+    "fonts": {
+      "ja_JP": [
+        "Jun101Pro-Light"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明朝下バー",
+    "entry": "c8f17d7b-75e4-4bec-83a7-87e93a9281b9/53c7b7bb-4ad0-4d37-805e-6a340fc46e94.json",
+    "capsuleID": "439525a3-d657-4d6f-b862-1692f6f2f9ed",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ゴシック 白",
+    "entry": "ca615ec0-f121-442d-a563-eaac124fe037/40880c2b-e1a9-4e42-88a7-861cbef3ce6a.json",
+    "capsuleID": "5434d3ac-7a2c-4b1a-a4a3-b5104496a963",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "アホ系",
+    "entry": "cae21e9a-412c-45b9-99fe-19dbb3516461/80f2d3b8-43af-41f9-a6e5-3ee373c72ad3.json",
+    "capsuleID": "f6c5732e-870b-4407-80f4-5e94170604a4",
+    "fonts": {
+      "ja_JP": [
+        "Tanuki-Permanent-Marker"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "らいと",
+    "entry": "caf4367b-1cee-4fca-b364-c5b2619bc114/e57cda64-be04-4cbc-b1b4-da20c39060c1.json",
+    "capsuleID": "7a2d335e-9d8b-420e-b790-6dc735237540",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "現在地",
+    "entry": "cb26a3ac-2f2b-4aa1-bca4-3cbd958529a4/8ca41290-87fa-41d5-97db-52eff6a82e3b.json",
+    "capsuleID": "f733a873-2f84-42cb-8902-200673665355",
+    "fonts": {
+      "ja_JP": [
+        "PalRamuneStd-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "かめてぃ",
+    "entry": "cce2a008-c66a-4f33-ab08-5a69a184c5bd/a98ddcdd-bee1-4d7c-a5f0-f11db48ff6cf.json",
+    "capsuleID": "98d08cb1-b8de-47ad-b32b-722b2035f3c5",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 マゼンタ",
+    "entry": "cffbebc1-a399-4b06-80d4-ac790d26bb8b/c1dc3ca2-59a1-4b62-a805-0056e8b2d1f3.json",
+    "capsuleID": "20d88372-41a1-4b15-bdc5-9c67f4841679",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 緑",
+    "entry": "d09fa786-6893-4a98-9bbe-d7c85a166248/01c8756d-3f41-4eb7-8b45-3bc70f8b0fcf.json",
+    "capsuleID": "9d6b9534-a3ef-41e6-8653-997193a76fc2",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "悲しい明朝黄色",
+    "entry": "d18408cf-8dac-4c13-973e-a5eff6936291/5a2def90-3629-407f-ab46-cbee4d7cb777.json",
+    "capsuleID": "5d50db7f-3f69-47f9-8fe2-1c3ecb762071",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_薄っピンク",
+    "entry": "d3f60839-39be-42d0-8399-3c391ff05473/c5fd4fd5-a727-4163-9d97-65f521cd6737.json",
+    "capsuleID": "cde38f6c-4349-4e47-828f-6b3e5b738632",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_ピンク",
+    "entry": "d46d443f-9a5b-44ea-bc07-1834c4bad484/440c34f6-eb61-445f-a38e-fca59cc10b8c.json",
+    "capsuleID": "190f7774-3364-4f26-a2fd-31779298c1eb",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_水色",
+    "entry": "d671f3db-94a1-4014-9f1e-9dcb4fd85c23/f50c506b-95f9-4aa6-91b9-f703e682ac65.json",
+    "capsuleID": "9d332262-0253-4e57-aa91-6e877fc2ef05",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 青色",
+    "entry": "d675eb37-1e74-474c-8ff8-dea0e255f5a5/6bc6da8e-7ebf-486a-b488-3d9b94068c43.json",
+    "capsuleID": "bfd9b149-34c0-4747-920e-e08ee01912d6",
+    "fonts": {
+      "ja_JP": [
+        "PopHappinessStd-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ゴースティング",
+    "entry": "d79d1037-080a-41c4-9234-392adbe3fb25/6799fdbd-4a57-4ca2-b091-1a985f04deca.json",
+    "capsuleID": "28da1e39-e947-4607-84cf-0acfd0cade18",
+    "fonts": {
+      "ja_JP": [
+        "FOTKsoReisho"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "真面目 赤",
+    "entry": "d825d9fa-56c7-4e77-a5bc-e2d0ed8fb64e/f6b032d3-5eb7-4f20-8c3c-3bb4a6b4a93e.json",
+    "capsuleID": "8d8acb4c-b90a-4dc2-a7ef-5101cb20d672",
+    "fonts": {
+      "ja_JP": [
+        "CezannePro-M"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "しゅん",
+    "entry": "d8767f65-b2af-45df-93f7-a127ab938a66/e343ba3f-fc03-41c2-972a-eb33d77170cf.json",
+    "capsuleID": "a61174b6-b102-4e51-ac97-15c39eb09fb1",
+    "fonts": {
+      "ja_JP": [
+        "KafuTechnoStd-E",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "らいとくん",
+    "entry": "da4c2477-18ca-4ee1-a4db-babdbb8c5608/b585b998-6a30-4ee9-9a1f-31b4f4a69356.json",
+    "capsuleID": "8005e72f-f0d4-4867-86b5-af0dc8c91011",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "tbs_zaemon",
+    "entry": "dbda7812-0ca5-46dc-a529-d57692213e66/93c1fe23-6fc5-48b3-b6e4-ac4285f3e08e.json",
+    "capsuleID": "be93afc7-c767-4abf-b38b-81294eed69e0",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8",
+        "UDKakugo_LargePr6-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "中央 文字透過",
+    "entry": "dcbacb35-05a2-49c5-8f25-ebd4475a38d9/a2c0b102-58d2-46a8-acc5-e7b37ae509e5.json",
+    "capsuleID": "e8d05e1c-efbd-4929-b1e5-234d5bffa8c5",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "キャプテン",
+    "entry": "e0b278ef-115f-4b9e-a8e4-8a622808a2cf/e85c5ef7-253e-41e5-81e3-324d8da2b6e6.json",
+    "capsuleID": "fa4633d6-1b31-419f-ab84-d39a1f83aa98",
+    "fonts": {
+      "ja_JP": [
+        "KafuTechnoStd-E",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 グレー",
+    "entry": "e0e90384-d763-494f-a0e7-cf7692cfce4f/2cf25aff-6afd-4630-a327-d492d104fb57.json",
+    "capsuleID": "d04d822c-1341-40ce-9042-99c3c03cbbdf",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "喋り 黄色",
+    "entry": "e2509321-4349-4472-9f4c-2e0abcd0937d/b14e5baf-2439-491b-9f70-fd5be0a2f676.json",
+    "capsuleID": "6b6fd109-e71a-4d97-b759-9364879fc990",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "感動系の円",
+    "entry": "e30a7109-35b7-4b8d-92c5-dc030283d088/2cd65399-592c-4a28-a7f6-7f4404c302b0.json",
+    "capsuleID": "347e9a9a-663e-4175-a926-a56edf392fc7",
+    "fonts": {
+      "ja_JP": []
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 オレンジ",
+    "entry": "e40fab43-81dc-4339-aab6-760abe771c74/f0106264-ef94-4563-9a3f-efd44d3e8de8.json",
+    "capsuleID": "e0c9f957-6ef4-440c-9673-a6b130917bbc",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "秘密基地　緑",
+    "entry": "e5497eac-0419-4580-bc24-edfbca0c6075/030b752c-4299-463f-af78-0f88032d5dec.json",
+    "capsuleID": "8853981d-1484-4a08-8cdd-b08b0f201e26",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ ゆーるか",
+    "entry": "e6ecedb3-7130-4c7d-a0e3-31c65a251fd3/f856cd33-8809-4d8d-8b80-0dbba0d303d8.json",
+    "capsuleID": "35461de7-041c-4f6e-a876-447fb892fe26",
+    "fonts": {
+      "ja_JP": [
+        "YurukaStd-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "EDGE​ しゅんてゃん",
+    "entry": "e70cde07-d469-443f-8515-6d7f88bb1f6c/44ad2aa4-d143-4e90-9fac-24739d01c3f6.json",
+    "capsuleID": "327f7ead-16ea-44e4-a523-83fbd1fb47e8",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "ピンク青グラデーションセクシー",
+    "entry": "e84a4a46-a682-45a5-96de-0c46be730ed9/aae6883e-0540-4248-9973-075b45acc41a.json",
+    "capsuleID": "22350303-dbfe-4571-a3f5-ca1e58fcf08d",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ しのん",
+    "entry": "e96a3f30-c6f8-42f0-871b-d45f3bced76d/9c23266e-8bdd-47ff-b503-60f75b8d5fef.json",
+    "capsuleID": "1012bf1e-5ecb-4953-8af3-531ee1c357cf",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "赤明朝",
+    "entry": "ea6b2729-e3cf-4fff-a41a-305d12f950a4/80150e5f-bb75-4a73-9ed6-fafcc2f8924f.json",
+    "capsuleID": "09f83793-2080-4d80-ae93-ae5c961e353a",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_オレンジ",
+    "entry": "ea71de2c-5fab-4419-9d10-9cacf880ea8f/ccd20e1e-dd0f-451a-8f6b-31febe193144.json",
+    "capsuleID": "c418512d-a369-4770-9b6a-2bf1d5e174d9",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "喋り 青",
+    "entry": "eac3be63-ef6f-4d3f-aeb1-53f0c01eca99/a9ecf28a-5ce8-4998-96c7-66befbcbab79.json",
+    "capsuleID": "2281dcc4-8e52-4da4-8788-ec388307d249",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ Kisi",
+    "entry": "ead20b2c-387c-41ec-ad9a-4fca641ed056/8ac9f883-b5b5-4ad4-99c0-04c979182c53.json",
+    "capsuleID": "86bc70c3-c52e-4dbf-a1dc-9c8cdbff7de8",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "明るい 赤",
+    "entry": "eb23aa14-8623-424b-aef9-a676485c198f/a5d255d6-8c09-4da1-8dc9-2d001ab44dc5.json",
+    "capsuleID": "c46fbe67-6bf3-4d7d-928d-d12b1bb4cc44",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-E"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "沈没船グレー",
+    "entry": "ebad4c6e-585d-4417-b966-757a0e8de6a8/317204a6-2d15-4b07-aeca-e2d8eef67e58.json",
+    "capsuleID": "f382abdc-ca12-496e-86c2-74c57e6b9d28",
+    "fonts": {
+      "ja_JP": [
+        "HiraKakuStdN-W8"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "お金",
+    "entry": "eccd8801-9c08-480f-8610-71df028b93bc/e5ab5295-3918-41a3-9128-e76c581ce409.json",
+    "capsuleID": "988ae2d1-8b72-4c84-966e-d05169735e09",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "3peace",
+    "entry": "ed93fe20-9b57-4b5e-a4cc-e35e79efdbb8/2da37ff4-4190-4ecb-8e86-deddfa307c0c.json",
+    "capsuleID": "632b36df-589f-488f-a3be-ce577edc87b8",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "SourceHanSansJP-Heavy"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "くま",
+    "entry": "f1772292-f991-4170-8acb-3f11857d6cab/35c3c481-c180-4109-8a75-4ae2fccbca73.json",
+    "capsuleID": "a6db91c5-01a7-4d9d-bb7b-21dbb2a78e0a",
+    "fonts": {
+      "ja_JP": [
+        "UDMarugo_LargePr6N-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "かっこいい系筆書き",
+    "entry": "f374c5be-bf82-4c2d-ac9f-6bb022f43a25/6c1245b0-ef09-4c28-9d77-92961f7c83b4.json",
+    "capsuleID": "e7a8d5b8-78c7-4a7e-8563-99a4bed5b3c5",
+    "fonts": {
+      "ja_JP": [
+        "FOTKsoGyosho"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "かっこいい赤グラ",
+    "entry": "f464ad15-2d7c-4aa5-b4f9-149ea8f5a101/3cb40392-559e-4de2-a0e4-e2d3620905de.json",
+    "capsuleID": "a54d058e-9838-4213-a4e9-cbe9ae7029a7",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 黄色",
+    "entry": "f4a06b14-e309-4f50-a1e2-d735ccb98fd7/aa3f1d96-b6ea-4488-9691-e77ac7a7c852.json",
+    "capsuleID": "18021f9d-8e11-493c-afb5-9aaa4a797411",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "真ん中不透明白明朝",
+    "entry": "f51f7287-9934-4bf5-9d3c-86e0d237bfe1/5c28172e-9a5a-4cb6-8ffd-af6884e3ccff.json",
+    "capsuleID": "aafdeff8-fe02-4721-9c65-f8ac0a54f708",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 エメラルドグリーン",
+    "entry": "f53af651-08bf-4c0b-b6f3-989864a40e83/a286578f-c47e-4dbe-87e5-cc94a610d6ff.json",
+    "capsuleID": "22feb6ff-1349-4ab1-a825-2d6b1bfabaf7",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "真ん中",
+    "entry": "f5c54006-1de0-47b8-958a-62f12f055c3a/b2f245a2-7a5f-431c-9b04-df1b3870a778.json",
+    "capsuleID": "a2b40154-eb00-4173-b444-45390de61658",
+    "fonts": {
+      "ja_JP": [
+        "ChiaroStd-B"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "らいとENG",
+    "entry": "f72042fe-667c-460f-9c9e-83cfc6274d56/4250ec20-c0de-4fd3-a26c-4acc84d0d65e.json",
+    "capsuleID": "178eb548-600f-4ed9-bf26-9a27a0f977ac",
+    "fonts": {
+      "ja_JP": [
+        "ADS-piccolo",
+        "KomikaAxis",
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "置いてきた左下",
+    "entry": "fb27f957-1a33-4719-912e-deaf4959073f/df27ab03-5837-4129-b740-3a7bc44cca85.json",
+    "capsuleID": "df68c7d5-9a10-4484-92be-67d22bd530f7",
+    "fonts": {
+      "ja_JP": [
+        "KafuTechnoStd-E"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 水色",
+    "entry": "fb3a7e69-5dd1-4f8c-9eff-355bfadca9b6/cec6c8d8-dcfa-4ded-98a0-d5ea0358b3c1.json",
+    "capsuleID": "5f1a52d6-b838-4129-a2ab-4284ac31b3e5",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "口語 黒",
+    "entry": "fb7ed7ff-afd8-4c62-be3c-a4a4c293b3f4/cd3e06ff-c3d8-4661-970a-ffe4698f7cbf.json",
+    "capsuleID": "69e416de-a7c6-400a-b264-e762ec5783e1",
+    "fonts": {
+      "ja_JP": [
+        "NewRodinProN-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025_オレンジ",
+    "entry": "fb80f4fc-7e9f-48ef-8cf5-a439eca20918/ccd20e1e-dd0f-451a-8f6b-31febe193144.json",
+    "capsuleID": "c418512d-a369-4770-9b6a-2bf1d5e174d9",
+    "fonts": {
+      "ja_JP": [
+        "RodinNTLGPro-EB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "クソガキテロップ",
+    "entry": "fb9ac5fe-22b8-4a04-9105-d94fcddfd984/5d758fd3-1313-4772-b398-eb291a354a1c.json",
+    "capsuleID": "f104936b-8d46-49c0-be01-66d816722b3a",
+    "fonts": {
+      "ja_JP": [
+        "NIS-JYAUN_P-83pv-RKSJ-H"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "中央 赤線",
+    "entry": "fd0a561a-7bc4-4cb6-bc6b-2c91d6350da3/7ee6020a-55ad-4480-89e4-ad7649736692.json",
+    "capsuleID": "431c91eb-9c7b-4b29-8d85-dd8a3cf47e09",
+    "fonts": {
+      "ja_JP": [
+        "SourceHanSerif-Bold"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "2025 緑",
+    "entry": "fe2874f7-862f-445b-b070-767301d592a2/225a208c-cbbd-44ed-a4ef-21abac3db1fa.json",
+    "capsuleID": "b2e8a86c-5cfa-4e61-82e8-c08c163c6fd7",
+    "fonts": {
+      "ja_JP": [
+        "UDKakugo_LargePr6N-HV"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "黒明朝",
+    "entry": "fec4be11-9355-4991-beb1-0274ae9fbbdc/4a1b6077-577d-4dd8-9084-2aa113f1daca.json",
+    "capsuleID": "ce2b10b0-2768-4421-a7e9-8c4240e1c7a6",
+    "fonts": {
+      "ja_JP": [
+        "MatisseProN-UB"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  },
+  {
+    "name": "Eセレ しゅん",
+    "entry": "fee6ee72-e9a8-45cb-afe4-a0c1c290d5fa/c672e49d-7a43-42ad-882f-045c4b49fbf2.json",
+    "capsuleID": "78bcc3e8-253b-4eab-aed9-681f2e0c036e",
+    "fonts": {
+      "ja_JP": [
+        "ModeMinALargeStd-M",
+        "PearlStd-L"
+      ]
+    },
+    "effects": [],
+    "path": "<外付けドライブ>/素材/動画編集/MOGRT/キャプテンしょーた.cclibs"
+  }
+]

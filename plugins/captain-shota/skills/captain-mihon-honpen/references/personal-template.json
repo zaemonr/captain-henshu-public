@@ -1,0 +1,148 @@
+{
+  "channel": "キャプテンしょーた",
+  "checked": "2026-10-26",
+  "source": {
+    "path": "<編集フォルダ>/01_チャンネル/01_キャプテンしょーた/01_編集中の案件/ドーパミン旅行CB/納品/ドーパミン旅行_SE163追加_未検証.prproj",
+    "current_sha256": "3922aaf82c2d5be10a84f755697f63defb0025d9a9d2726d66069122c746a780",
+    "evidence_sha256": "25b9ff5a54f390919688b24cb609baa1baa992a35a1ba76ed2f311aceddb5c3f",
+    "sequence_uid": "3b80e0f7-41d3-4fe2-97a8-29c513e3dbb9"
+  },
+  "status": "見本パーツ集と空の編集用シーケンスを作成。構造・区間時刻・原本非変更を確認。再リンク、フォント、再生、文字変更後の保存・再読込みは未検証。",
+  "library_root": "<編集フォルダ>",
+  "channel_root": "<編集フォルダ>/01_チャンネル/01_キャプテンしょーた",
+  "shared_assets": "<編集フォルダ>/03_共通素材",
+  "sample_project_created": true,
+  "premiere_verified": false,
+  "candidates": [
+    {
+      "id": "22141",
+      "track": "V6",
+      "start": 56.57318333333333,
+      "end": 57.59086666666666,
+      "texts": [
+        "ということで、今回"
+      ],
+      "fonts": [
+        "NewRodinProN-EB"
+      ],
+      "previous_id": "22016"
+    },
+    {
+      "id": "23105",
+      "track": "V7",
+      "start": 60.6606,
+      "end": 61.49476666666666,
+      "texts": [
+        "っしゃー!!"
+      ],
+      "fonts": [
+        "ComicReggaeStd-B"
+      ],
+      "previous_id": "22978"
+    },
+    {
+      "id": "23106",
+      "track": "V7",
+      "start": 61.49476666666666,
+      "end": 63.32993333333334,
+      "texts": [
+        "ドパガキです"
+      ],
+      "fonts": [
+        "MatisseProN-UB"
+      ],
+      "previous_id": "22979"
+    },
+    {
+      "id": "23110",
+      "track": "V7",
+      "start": 114.06395,
+      "end": 116.83338333333333,
+      "texts": [
+        "ドパりすぎ"
+      ],
+      "fonts": [
+        "KurokaneStd-EB"
+      ],
+      "previous_id": "22983"
+    },
+    {
+      "id": "23546",
+      "track": "V8",
+      "start": 95.21178333333333,
+      "end": 97.34725,
+      "texts": [
+        "ドパガキの中のドパガキ"
+      ],
+      "fonts": [
+        "NewRodinProN-EB"
+      ],
+      "previous_id": "23419"
+    }
+  ],
+  "sample_project": "<編集フォルダ>/01_チャンネル/01_キャプテンしょーた/03_見本/自分用編集見本_v01.prproj",
+  "created_sequences": [
+    {
+      "name": "00_見本パーツ集_キャプテンしょーた",
+      "uid": "75a899d4-4752-4437-ad1d-db663023e0dc",
+      "duration": 12.595916666666668,
+      "segments": [
+        {
+          "label": "01_通常会話",
+          "source_start": 56.57318333333333,
+          "source_end": 57.59086666666666,
+          "sample_start": 0.0,
+          "sample_end": 1.0176833333333333,
+          "clips": 9
+        },
+        {
+          "label": "02_リアクション",
+          "source_start": 60.6606,
+          "source_end": 61.49476666666666,
+          "sample_start": 2.018683333333333,
+          "sample_end": 2.85285,
+          "clips": 7
+        },
+        {
+          "label": "03_強調とSE",
+          "source_start": 61.49476666666666,
+          "source_end": 63.32993333333334,
+          "sample_start": 3.85385,
+          "sample_end": 5.689016666666666,
+          "clips": 8
+        },
+        {
+          "label": "04_ツッコミとSE",
+          "source_start": 114.06395,
+          "source_end": 116.83338333333333,
+          "sample_start": 6.690016666666667,
+          "sample_end": 9.45945,
+          "clips": 8
+        },
+        {
+          "label": "05_補足会話",
+          "source_start": 95.21178333333333,
+          "source_end": 97.34725,
+          "sample_start": 10.46045,
+          "sample_end": 12.595916666666668,
+          "clips": 7
+        }
+      ]
+    },
+    {
+      "name": "01_編集用_キャプテンしょーた",
+      "uid": "36d8032d-0d4d-406d-8218-b50e66e188af",
+      "duration": 0.0,
+      "segments": []
+    }
+  ],
+  "authoring_project": "<編集フォルダ>/01_チャンネル/01_キャプテンしょーた/03_見本/キャプテンしょーた_見本プロジェクト.prproj",
+  "authoring_status": "1本の見本シーケンス。通常テロップ登録済み。追加18種の用途をユーザー確認済み、17種は固定SE、通常_真面目ツッコミはSEなし。全編実聴等は未検証。",
+  "authoring_sequences": [
+    "キャプテンしょーた_見本シーケンス"
+  ],
+  "obsolete_projects_status": "旧v01と重複v02_1はユーザー指定でゴミ箱へ移動。旧版参照は履歴。",
+  "authoring_sequence_uid": "e17c82f8-44f4-459d-9871-deac5a418e0f",
+  "confirmed_telop_rules": "telop-usage-se.md",
+  "confirmed_telop_assets": "telop-usage-se.json"
+}

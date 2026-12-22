@@ -1,0 +1,260 @@
+{
+  "video_duration": 757.683,
+  "sequence_end": 757.6666666666666,
+  "graphics": 135,
+  "graphics_coverage_seconds": 332.4999999999998,
+  "graphics_duration_median": 1.7666666666666515,
+  "V1_clips": 212,
+  "V1_median_duration": 2.550000000000006,
+  "SE_count": 47,
+  "SE_unique": 25,
+  "SE_per_min": 3.721873131639485,
+  "SE_same_frame_graphic": 37,
+  "SE_within_one_frame_graphic": 37,
+  "BGM_segments": 26,
+  "BGM_unique": 19,
+  "fonts": [
+    {
+      "name": "NIS-JYAUN_P-83pv-RKSJ-H",
+      "clips": 74,
+      "installed_exact": false
+    },
+    {
+      "name": "MatisseProN-UB",
+      "clips": 19,
+      "installed_exact": false
+    },
+    {
+      "name": "MatisseProN-EB",
+      "clips": 10,
+      "installed_exact": false
+    },
+    {
+      "name": "KleePro-M",
+      "clips": 4,
+      "installed_exact": false
+    },
+    {
+      "name": "YurukaStd-UB",
+      "clips": 3,
+      "installed_exact": false
+    },
+    {
+      "name": "MatisseProN-DB",
+      "clips": 3,
+      "installed_exact": false
+    },
+    {
+      "name": "MatisseProN-M",
+      "clips": 3,
+      "installed_exact": false
+    },
+    {
+      "name": "UDKakugo_LargePr6N-B",
+      "clips": 2,
+      "installed_exact": false
+    },
+    {
+      "name": "RodinNTLGPro-EB",
+      "clips": 2,
+      "installed_exact": false
+    },
+    {
+      "name": "SourceHanSerif-Medium",
+      "clips": 2,
+      "installed_exact": false
+    },
+    {
+      "name": "PopFuryStd-B",
+      "clips": 2,
+      "installed_exact": false
+    },
+    {
+      "name": "HoureiStd-EB",
+      "clips": 1,
+      "installed_exact": false
+    },
+    {
+      "name": "mplus-1p-black",
+      "clips": 1,
+      "installed_exact": false
+    },
+    {
+      "name": "MJO_YokochouFight",
+      "clips": 1,
+      "installed_exact": false
+    },
+    {
+      "name": "PearlStd-L",
+      "clips": 1,
+      "installed_exact": false
+    },
+    {
+      "name": "UDKakugo_LargePr6-HV",
+      "clips": 1,
+      "installed_exact": false
+    },
+    {
+      "name": "Ohhige113",
+      "clips": 1,
+      "installed_exact": false
+    }
+  ],
+  "bgm_track_gaps": [
+    {
+      "start": 14.25,
+      "end": 15.316666666666666,
+      "duration": 1.0666666666666664,
+      "tc": "00:00:14:15",
+      "end_tc": "00:00:15:19"
+    },
+    {
+      "start": 26.783333333333335,
+      "end": 31.0,
+      "duration": 4.216666666666665,
+      "tc": "00:00:26:47",
+      "end_tc": "00:00:31:00"
+    },
+    {
+      "start": 39.6,
+      "end": 40.916666666666664,
+      "duration": 1.3166666666666629,
+      "tc": "00:00:39:36",
+      "end_tc": "00:00:40:55"
+    },
+    {
+      "start": 83.4,
+      "end": 92.3,
+      "duration": 8.899999999999991,
+      "tc": "00:01:23:24",
+      "end_tc": "00:01:32:18"
+    },
+    {
+      "start": 105.68333333333334,
+      "end": 111.03333333333333,
+      "duration": 5.349999999999994,
+      "tc": "00:01:45:41",
+      "end_tc": "00:01:51:02"
+    },
+    {
+      "start": 120.66666666666667,
+      "end": 126.73333333333333,
+      "duration": 6.066666666666663,
+      "tc": "00:02:00:40",
+      "end_tc": "00:02:06:44"
+    },
+    {
+      "start": 163.05,
+      "end": 164.75,
+      "duration": 1.6999999999999886,
+      "tc": "00:02:43:03",
+      "end_tc": "00:02:44:45"
+    },
+    {
+      "start": 267.1666666666667,
+      "end": 268.18333333333334,
+      "duration": 1.0166666666666515,
+      "tc": "00:04:27:10",
+      "end_tc": "00:04:28:11"
+    },
+    {
+      "start": 316.56666666666666,
+      "end": 318.5,
+      "duration": 1.9333333333333371,
+      "tc": "00:05:16:34",
+      "end_tc": "00:05:18:30"
+    },
+    {
+      "start": 354.8,
+      "end": 357.15,
+      "duration": 2.349999999999966,
+      "tc": "00:05:54:48",
+      "end_tc": "00:05:57:09"
+    },
+    {
+      "start": 388.6666666666667,
+      "end": 389.81666666666666,
+      "duration": 1.1499999999999773,
+      "tc": "00:06:28:40",
+      "end_tc": "00:06:29:49"
+    },
+    {
+      "start": 399.46666666666664,
+      "end": 400.6333333333333,
+      "duration": 1.1666666666666856,
+      "tc": "00:06:39:28",
+      "end_tc": "00:06:40:38"
+    },
+    {
+      "start": 424.5833333333333,
+      "end": 426.3333333333333,
+      "duration": 1.75,
+      "tc": "00:07:04:35",
+      "end_tc": "00:07:06:20"
+    },
+    {
+      "start": 434.6166666666667,
+      "end": 436.6166666666667,
+      "duration": 2.0,
+      "tc": "00:07:14:37",
+      "end_tc": "00:07:16:37"
+    },
+    {
+      "start": 483.5,
+      "end": 489.71666666666664,
+      "duration": 6.21666666666664,
+      "tc": "00:08:03:30",
+      "end_tc": "00:08:09:43"
+    },
+    {
+      "start": 532.2666666666667,
+      "end": 533.4333333333333,
+      "duration": 1.1666666666666288,
+      "tc": "00:08:52:16",
+      "end_tc": "00:08:53:26"
+    },
+    {
+      "start": 573.35,
+      "end": 573.95,
+      "duration": 0.6000000000000227,
+      "tc": "00:09:33:21",
+      "end_tc": "00:09:33:57"
+    },
+    {
+      "start": 590.0333333333333,
+      "end": 590.6833333333333,
+      "duration": 0.6499999999999773,
+      "tc": "00:09:50:02",
+      "end_tc": "00:09:50:41"
+    },
+    {
+      "start": 597.9666666666667,
+      "end": 599.6,
+      "duration": 1.6333333333333258,
+      "tc": "00:09:57:58",
+      "end_tc": "00:09:59:36"
+    },
+    {
+      "start": 602.45,
+      "end": 603.5833333333334,
+      "duration": 1.1333333333333258,
+      "tc": "00:10:02:27",
+      "end_tc": "00:10:03:35"
+    },
+    {
+      "start": 649.2166666666667,
+      "end": 650.9666666666667,
+      "duration": 1.75,
+      "tc": "00:10:49:13",
+      "end_tc": "00:10:50:58"
+    },
+    {
+      "start": 686.4333333333333,
+      "end": 687.6833333333333,
+      "duration": 1.25,
+      "tc": "00:11:26:26",
+      "end_tc": "00:11:27:41"
+    }
+  ],
+  "notes": "BGMの空白はA3とAxol直置き区間のみ。末尾A5ネストは別記。完全無音を意味しない。"
+}

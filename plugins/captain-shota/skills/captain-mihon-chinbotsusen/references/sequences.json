@@ -1,0 +1,329 @@
+[
+  {
+    "uid": "a5301fee-5a04-4a37-828a-a1de66e95a7a",
+    "name": "DJI_20260725141334_0628_D_A02",
+    "tracks": [
+      [
+        "V1",
+        151,
+        "false"
+      ],
+      [
+        "V2",
+        62,
+        "false"
+      ],
+      [
+        "V3",
+        44,
+        "false"
+      ],
+      [
+        "V4",
+        13,
+        "false"
+      ],
+      [
+        "V5",
+        25,
+        "false"
+      ],
+      [
+        "V6",
+        6,
+        "false"
+      ],
+      [
+        "V7",
+        0,
+        "false"
+      ],
+      [
+        "V8",
+        3,
+        "false"
+      ],
+      [
+        "A1",
+        143,
+        "false"
+      ],
+      [
+        "A2",
+        36,
+        "false"
+      ],
+      [
+        "A3",
+        26,
+        "false"
+      ],
+      [
+        "A4",
+        56,
+        "false"
+      ],
+      [
+        "A5",
+        0,
+        "false"
+      ],
+      [
+        "A6",
+        0,
+        "false"
+      ],
+      [
+        "A7",
+        0,
+        "false"
+      ],
+      [
+        "A8",
+        0,
+        "false"
+      ]
+    ],
+    "export": "{\"CTI\":0,\"CustomData\":\"{\\\"MoreVideo\\\":false,\\\"MoreAudio\\\":false}\",\"CustomIn\":0,\"CustomOut\":192800239632000,\"Display\":106,\"DisplayName\":\"\",\"DoAudio\":true,\"DoExport\":true,\"DoVideo\":true,\"InPoint\":0,\"OWOutput\":false,\"OutPath\":\"<外付けドライブ>/キャプテンしょーたの沈没船/完成/EDGEハウスが解散になった本当の理由.mp4\",\"OutPoint\":194207200387200,\"Range\":0,\"SIVersion\":7,\"ShowAdvance\":false,\"WorkIn\":0,\"WorkOut\":194207200387200,\"XMPMetadata\":\"\"}",
+    "fps": 59.94005994005994,
+    "rect": "0,0,1920,1080"
+  },
+  {
+    "uid": "06840456-1a03-478a-b02f-fc061a930394",
+    "name": "ネストされたシーケンス 01",
+    "tracks": [
+      [
+        "V1",
+        3,
+        "false"
+      ],
+      [
+        "V2",
+        2,
+        "false"
+      ],
+      [
+        "V3",
+        3,
+        "false"
+      ],
+      [
+        "V4",
+        6,
+        "false"
+      ],
+      [
+        "V5",
+        1,
+        "false"
+      ],
+      [
+        "V6",
+        2,
+        "false"
+      ],
+      [
+        "V7",
+        2,
+        "false"
+      ],
+      [
+        "V8",
+        2,
+        "false"
+      ],
+      [
+        "A1",
+        0,
+        "false"
+      ]
+    ],
+    "export": null,
+    "fps": 59.94005994005994,
+    "rect": "0,0,1920,1080"
+  },
+  {
+    "uid": "ebce5fe4-4b78-4ab0-98a6-ab65337f43d6",
+    "name": "ネストされたシーケンス 03",
+    "tracks": [
+      [
+        "V1",
+        11,
+        "false"
+      ],
+      [
+        "V2",
+        7,
+        "false"
+      ],
+      [
+        "V3",
+        8,
+        "false"
+      ],
+      [
+        "V4",
+        0,
+        "false"
+      ],
+      [
+        "V5",
+        3,
+        "false"
+      ],
+      [
+        "A1",
+        2,
+        "false"
+      ]
+    ],
+    "export": null,
+    "fps": 59.94005994005994,
+    "rect": "0,0,1920,1080"
+  },
+  {
+    "uid": "583ebe5f-e26e-49e0-937c-89e4bfd14d38",
+    "name": "ネストされたシーケンス 04",
+    "tracks": [
+      [
+        "V1",
+        0,
+        "false"
+      ],
+      [
+        "A1",
+        2,
+        "false"
+      ]
+    ],
+    "export": null,
+    "fps": 59.94005994005994,
+    "rect": "0,0,1920,1080"
+  },
+  {
+    "uid": "810330c7-ea22-4dc3-85cb-79a36f66bc1e",
+    "name": "さむね",
+    "tracks": [
+      [
+        "V1",
+        4,
+        "false"
+      ],
+      [
+        "V2",
+        0,
+        "false"
+      ],
+      [
+        "V3",
+        0,
+        "false"
+      ],
+      [
+        "A1",
+        4,
+        "false"
+      ],
+      [
+        "A2",
+        0,
+        "false"
+      ],
+      [
+        "A3",
+        0,
+        "false"
+      ],
+      [
+        "A4",
+        0,
+        "false"
+      ]
+    ],
+    "export": null,
+    "fps": 59.94005994005994,
+    "rect": "0,0,1920,1080"
+  },
+  {
+    "uid": "eb38f3f1-9ede-4cca-a0e2-8e5dae87056e",
+    "name": "ネストされたシーケンス 05",
+    "tracks": [
+      [
+        "V1",
+        0,
+        "false"
+      ],
+      [
+        "A1",
+        0,
+        "false"
+      ],
+      [
+        "A2",
+        2,
+        "false"
+      ]
+    ],
+    "export": null,
+    "fps": 59.94005994005994,
+    "rect": "0,0,1920,1080"
+  },
+  {
+    "uid": "27975d41-e632-4838-bd31-9eec2cf52959",
+    "name": "ショート",
+    "tracks": [
+      [
+        "V1",
+        1,
+        "false"
+      ],
+      [
+        "V2",
+        0,
+        "false"
+      ],
+      [
+        "V3",
+        0,
+        "false"
+      ],
+      [
+        "A1",
+        0,
+        "false"
+      ],
+      [
+        "A2",
+        0,
+        "false"
+      ],
+      [
+        "A3",
+        0,
+        "false"
+      ],
+      [
+        "A4",
+        0,
+        "false"
+      ]
+    ],
+    "export": null,
+    "fps": 59.94005994005994,
+    "rect": "0,0,1080,1920"
+  },
+  {
+    "uid": "87d58282-34a7-45f3-b243-9c60e95a8586",
+    "name": "IMG_6050",
+    "tracks": [
+      [
+        "A1",
+        3,
+        "false"
+      ]
+    ],
+    "export": null,
+    "fps": 59.94005994005994,
+    "rect": "0,0,1920,1080"
+  }
+]

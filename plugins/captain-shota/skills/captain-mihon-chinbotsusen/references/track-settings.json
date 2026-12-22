@@ -1,0 +1,360 @@
+[
+  {
+    "track": "A1",
+    "effects": [
+      {
+        "tag": "AudioFilterComponent",
+        "id": "3810",
+        "name": "1eee85a7-3087-439e-906d-dc6204330e25",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5545",
+        "name": "バイパス",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5546",
+        "name": "AutoGate を有効化",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+          "CurrentValue": "0"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5547",
+        "name": "AutoGate しきい値",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.666666686535,0,0,0,0,0,0",
+          "CurrentValue": "0.66666668653488159"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5548",
+        "name": "AutoGate アタック",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.090909093618,0,0,0,0,0,0",
+          "CurrentValue": "0.090909093618392944"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5549",
+        "name": "AutoGate リリース",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.111111111939,0,0,0,0,0,0",
+          "CurrentValue": "0.1111111119389534"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5550",
+        "name": "AutoGate ホールド",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.009009008296,0,0,0,0,0,0",
+          "CurrentValue": "0.0090090082958340645"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5551",
+        "name": "コンプレッサーを有効化",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5552",
+        "name": "コンプレッサーしきい値",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.666666686535,0,0,0,0,0,0",
+          "CurrentValue": "0.66666668653488159"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5553",
+        "name": "コンプレッサー比",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+          "CurrentValue": "0"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5554",
+        "name": "コンプレッサーアタック",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.090909093618,0,0,0,0,0,0",
+          "CurrentValue": "0.090909093618392944"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5555",
+        "name": "コンプレッサーリリース",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.081632651389,0,0,0,0,0,0",
+          "CurrentValue": "0.081632651388645172"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5556",
+        "name": "コンプレッサーゲイン補正",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.604166686535,0,0,0,0,0,0",
+          "CurrentValue": "0.60416668653488159"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5557",
+        "name": "エクスパンダーを有効化",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+          "CurrentValue": "0"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5558",
+        "name": "エクスパンダーしきい値",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.666666686535,0,0,0,0,0,0",
+          "CurrentValue": "0.66666668653488159"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5559",
+        "name": "エクスパンダー比",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+          "CurrentValue": "0"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5560",
+        "name": "リミッターを有効化",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5561",
+        "name": "リミッターのしきい値",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.933333337307,0,0,0,0,0,0",
+          "CurrentValue": "0.93333333730697632"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5562",
+        "name": "リミッターリリース",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.081632651389,0,0,0,0,0,0",
+          "CurrentValue": "0.081632651388645172"
+        }
+      },
+      {
+        "tag": "AudioFilterComponent",
+        "id": "3811",
+        "name": "c6762838-e451-4d22-9c90-b0eaa734605a",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5563",
+        "name": "バイパス",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5564",
+        "name": "適用量",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.390871196985,0,0,0,0,0,0",
+          "CurrentValue": "0.39087119698524475"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5565",
+        "name": "メイクアップゲイン",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+          "CurrentValue": "0"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5566",
+        "name": "自動ゲイン",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+          "CurrentValue": "0"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5567",
+        "name": "シェルビングタイプ",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+          "CurrentValue": "0"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5568",
+        "name": "差信号を出力",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+          "CurrentValue": "0"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5569",
+        "name": "ボリューム",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5570",
+        "name": "ミュート",
+        "values": {}
+      }
+    ]
+  },
+  {
+    "track": "A2",
+    "effects": [
+      {
+        "tag": "AudioComponentParam",
+        "id": "5641",
+        "name": "ボリューム",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5642",
+        "name": "ミュート",
+        "values": {}
+      }
+    ]
+  },
+  {
+    "track": "A3",
+    "effects": [
+      {
+        "tag": "AudioComponentParam",
+        "id": "5679",
+        "name": "ボリューム",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.159816622734,0,0,0,0,0,0",
+          "CurrentValue": "0.15981662273406982"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5680",
+        "name": "ミュート",
+        "values": {}
+      }
+    ]
+  },
+  {
+    "track": "A4",
+    "effects": [
+      {
+        "tag": "AudioComponentParam",
+        "id": "5743",
+        "name": "ボリューム",
+        "values": {
+          "StartKeyframe": "-91445760000000000,0.448742717505,0,0,0,0,0,0",
+          "CurrentValue": "0.44874271750450134"
+        }
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5744",
+        "name": "ミュート",
+        "values": {}
+      }
+    ]
+  },
+  {
+    "track": "A5",
+    "effects": [
+      {
+        "tag": "AudioComponentParam",
+        "id": "5745",
+        "name": "ボリューム",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5746",
+        "name": "ミュート",
+        "values": {}
+      }
+    ]
+  },
+  {
+    "track": "A6",
+    "effects": [
+      {
+        "tag": "AudioComponentParam",
+        "id": "5747",
+        "name": "ボリューム",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5748",
+        "name": "ミュート",
+        "values": {}
+      }
+    ]
+  },
+  {
+    "track": "A7",
+    "effects": [
+      {
+        "tag": "AudioComponentParam",
+        "id": "5749",
+        "name": "ボリューム",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5750",
+        "name": "ミュート",
+        "values": {}
+      }
+    ]
+  },
+  {
+    "track": "A8",
+    "effects": [
+      {
+        "tag": "AudioComponentParam",
+        "id": "5751",
+        "name": "ボリューム",
+        "values": {}
+      },
+      {
+        "tag": "AudioComponentParam",
+        "id": "5752",
+        "name": "ミュート",
+        "values": {}
+      }
+    ]
+  }
+]

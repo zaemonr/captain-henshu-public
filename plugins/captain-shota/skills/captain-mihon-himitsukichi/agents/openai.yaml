@@ -1,0 +1,5 @@
+interface:
+  display_name: 秘密基地の見本
+  short_description: 秘密基地（@cptsecretbase）のテロップの型・話者の色・固定SE・見本。captain-shota と一緒に使う
+policy:
+  allow_implicit_invocation: true

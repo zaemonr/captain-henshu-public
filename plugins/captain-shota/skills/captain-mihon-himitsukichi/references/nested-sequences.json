@@ -1,0 +1,1331 @@
+[
+  {
+    "uid": "73e332bf-9101-4cd4-9468-26115c696166",
+    "name": "キャプテン視点",
+    "tracks": [
+      {
+        "track": "V1",
+        "settings": "<VideoClipTrack ObjectUID=\"cc1d5d95-63c8-4508-8297-4deeecebe0f4\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<MZ.SourceTrackState>0</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>0</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>1</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1447\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0<"
+      },
+      {
+        "track": "V2",
+        "settings": "<VideoClipTrack ObjectUID=\"d969cc72-b986-408a-abc4-a75274f58988\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<MZ.SourceTrackState>0</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>-1</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>2</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1908\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>"
+      },
+      {
+        "track": "A1",
+        "settings": "<AudioClipTrack ObjectUID=\"a129aae4-839f-49e0-b921-1103e3ac5e8f\" ClassID=\"097f6203-99ae-11d5-84f2-8cf14bde7040\" Version=\"7\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<TL.SQTrackAudioKeyframeStyle>0</TL.SQTrackAudioKeyframeStyle>\n\t\t\t\t\t\t<CM.KeyframeMode>true</CM.KeyframeMode>\n\t\t\t\t\t\t<MZ.SourceTrackState>0</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>0</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>2</ID>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1448\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipIt"
+      },
+      {
+        "track": "A2",
+        "settings": "<AudioClipTrack ObjectUID=\"eaafdcef-b9f5-4500-8dc9-5367cc805397\" ClassID=\"097f6203-99ae-11d5-84f2-8cf14bde7040\" Version=\"7\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<TL.SQTrackAudioKeyframeStyle>0</TL.SQTrackAudioKeyframeStyle>\n\t\t\t\t\t\t<MZ.SourceTrackState>0</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>-1</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>3</ID>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1449\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009<"
+      }
+    ],
+    "rows": [
+      {
+        "id": "1447",
+        "track": "V1",
+        "start": 0.0,
+        "end": 1142.4833333333333,
+        "name": "2026-02-10 22-57-08.mp4",
+        "in": 2.5,
+        "out": 1144.9833333333333,
+        "path": "J:\\キャプテンしょーたの秘密基地\\動画素材\\りあんQTDLilyチーミング\\2026-02-10 22-57-08.mp4",
+        "source_type": "VideoMediaSource",
+        "effects": [],
+        "source_xml": "<VideoMediaSource ObjectID=\"884\" ClassID=\"e64ddf74-8fac-4682-8aa8-0e0ca2248949\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"c6da67a2-5191-484d-8d2c-4d49eefcc3e7\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>290844086400000</OriginalDuration>\n\t</VideoMediaSource>\n\t"
+      },
+      {
+        "id": "1908",
+        "track": "V2",
+        "start": 0.0,
+        "end": 1142.45,
+        "name": "2026-02-10 22-57-11.mp4",
+        "in": 0.0,
+        "out": 1142.45,
+        "path": "J:\\キャプテンしょーたの秘密基地\\動画素材\\りあんQTDLilyチーミング\\2026-02-10 22-57-11.mp4",
+        "source_type": "VideoMediaSource",
+        "effects": [
+          {
+            "id": "5354",
+            "name": "モーション",
+            "match": "AE.ADBE Motion",
+            "params": [
+              {
+                "Name": "位置",
+                "ParameterID": "1",
+                "StartKeyframe": "-91445760000000000,0.12777039408683777:0.33215132355690002,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "スケール",
+                "ParameterID": "2",
+                "StartKeyframe": "-91445760000000000,77.659591674805,0,0,0,0,0,0"
+              },
+              {
+                "Name": "スケール (幅)",
+                "ParameterID": "3",
+                "StartKeyframe": "-91445760000000000,77.659591674805,0,0,0,0,0,0"
+              },
+              {
+                "Name": " ",
+                "ParameterID": "4",
+                "StartKeyframe": "-91445760000000000,true,0,0,0,0,0,0"
+              },
+              {
+                "Name": "回転",
+                "ParameterID": "5",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "アンカーポイント",
+                "ParameterID": "6",
+                "StartKeyframe": "-91445760000000000,0.5:0.5,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "アンチフリッカー",
+                "ParameterID": "7",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (左端)",
+                "ParameterID": "8",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (上端)",
+                "ParameterID": "9",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (右端)",
+                "ParameterID": "10",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (下端)",
+                "ParameterID": "11",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              }
+            ]
+          },
+          {
+            "id": "5355",
+            "name": "クロップ",
+            "match": "AE.ADBE AECrop",
+            "params": [
+              {
+                "Name": "左",
+                "ParameterID": "1",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "上",
+                "ParameterID": "2",
+                "StartKeyframe": "-91445760000000000,21.207717895508,0,0,0,0,0,0"
+              },
+              {
+                "Name": "右",
+                "ParameterID": "3",
+                "StartKeyframe": "-91445760000000000,27.391296386719,0,0,0,0,0,0"
+              },
+              {
+                "Name": "下",
+                "ParameterID": "4",
+                "StartKeyframe": "-91445760000000000,3.043472290039,0,0,0,0,0,0"
+              },
+              {
+                "Name": " ",
+                "ParameterID": "5",
+                "StartKeyframe": "-91445760000000000,false,0,0,0,0,0,0"
+              },
+              {
+                "Name": "エッジをぼかす",
+                "ParameterID": "6",
+                "StartKeyframe": "-91445760000000000,0,0,0,0,0,0,0"
+              }
+            ]
+          }
+        ],
+        "source_xml": "<VideoMediaSource ObjectID=\"906\" ClassID=\"e64ddf74-8fac-4682-8aa8-0e0ca2248949\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"376952df-c580-42e3-9d35-b7525a40b1a7\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>290928758400000</OriginalDuration>\n\t</VideoMediaSource>\n\t"
+      },
+      {
+        "id": "1448",
+        "track": "A1",
+        "start": 0.0,
+        "end": 1142.45,
+        "name": "2026-02-10 22-57-08.mp4",
+        "in": 2.5,
+        "out": 1144.95,
+        "path": "J:\\キャプテンしょーたの秘密基地\\動画素材\\りあんQTDLilyチーミング\\2026-02-10 22-57-08.mp4",
+        "source_type": "AudioMediaSource",
+        "effects": [],
+        "source_xml": "<AudioMediaSource ObjectID=\"888\" ClassID=\"f588da05-fc2a-4fbc-9383-74d653b379e3\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"30ac3aa4-fbc0-4ec4-b69a-303176c4e906\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>290838159360000</OriginalDuration>\n\t</AudioMediaSource>\n\t"
+      },
+      {
+        "id": "1449",
+        "track": "A2",
+        "start": 0.0,
+        "end": 1142.45,
+        "name": "2026-02-10 22-57-08.mp4",
+        "in": 2.5,
+        "out": 1144.95,
+        "path": "J:\\キャプテンしょーたの秘密基地\\動画素材\\りあんQTDLilyチーミング\\2026-02-10 22-57-08.mp4",
+        "source_type": "AudioMediaSource",
+        "effects": [],
+        "source_xml": "<AudioMediaSource ObjectID=\"897\" ClassID=\"f588da05-fc2a-4fbc-9383-74d653b379e3\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"07aafa02-4062-4a6b-b9d3-c7c11e9f04b6\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>290838159360000</OriginalDuration>\n\t</AudioMediaSource>\n\t"
+      }
+    ]
+  },
+  {
+    "uid": "94c54a60-ae00-4f12-b848-5af058fd4e6e",
+    "name": "ネストされたシーケンス 02",
+    "tracks": [
+      {
+        "track": "V1",
+        "settings": "<VideoClipTrack ObjectUID=\"efaec1a3-638a-4c56-83a3-d0cc8892668e\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>1</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1916\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t</VideoClipTrack>\n\t"
+      },
+      {
+        "track": "V2",
+        "settings": "<VideoClipTrack ObjectUID=\"3314ae48-1535-4400-92a1-23ef8587dff5\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<ID>2</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1917\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t</VideoClipTrack>\n\t"
+      },
+      {
+        "track": "A1",
+        "settings": "<AudioClipTrack ObjectUID=\"dad75b62-2f60-4a49-b1fe-d62037fd7b9e\" ClassID=\"097f6203-99ae-11d5-84f2-8cf14bde7040\" Version=\"7\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<CM.KeyframeMode>true</CM.KeyframeMode>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>2</ID>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t\t<AudioTrack Version=\"12\">\n\t\t\t<ComponentOwner Version=\"1\">\n\t\t\t\t<Components ObjectRef=\"1918\" />\n\t\t\t</ComponentOwner>\n\t\t\t<Panner ObjectRef=\"1919\" "
+      }
+    ],
+    "rows": [
+      {
+        "id": "1916",
+        "track": "V1",
+        "start": 0.0,
+        "end": 1142.4833333333333,
+        "name": "キャプテン視点",
+        "in": 0.0,
+        "out": 1142.4833333333333,
+        "path": "",
+        "source_type": "VideoSequenceSource",
+        "effects": [],
+        "source_xml": "<VideoSequenceSource ObjectID=\"415\" ClassID=\"4752dfa9-7a7e-4a3b-a25b-cafde1a8d036\" Version=\"3\">\n\t\t<SequenceSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Sequence ObjectURef=\"73e332bf-9101-4cd4-9468-26115c696166\" />\n\t\t</SequenceSource>\n\t\t<OriginalDuration>290209046400000</OriginalDuration>\n\t</VideoSequenceSource>\n\t"
+      },
+      {
+        "id": "1917",
+        "track": "V2",
+        "start": 0.0,
+        "end": 1142.45,
+        "name": "2026-02-10 22-57-11.mp4",
+        "in": 0.0,
+        "out": 1142.45,
+        "path": "J:\\キャプテンしょーたの秘密基地\\動画素材\\りあんQTDLilyチーミング\\2026-02-10 22-57-11.mp4",
+        "source_type": "VideoMediaSource",
+        "effects": [
+          {
+            "id": "5364",
+            "name": "モーション",
+            "match": "AE.ADBE Motion",
+            "params": [
+              {
+                "Name": "位置",
+                "ParameterID": "1",
+                "StartKeyframe": "-91445760000000000,0.48138297872340419:0.42907801418439739,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "スケール",
+                "ParameterID": "2",
+                "StartKeyframe": "-91445760000000000,117.28727722168,0,0,0,0,0,0"
+              },
+              {
+                "Name": "スケール (幅)",
+                "ParameterID": "3",
+                "StartKeyframe": "-91445760000000000,117.28727722168,0,0,0,0,0,0"
+              },
+              {
+                "Name": " ",
+                "ParameterID": "4",
+                "StartKeyframe": "-91445760000000000,true,0,0,0,0,0,0"
+              },
+              {
+                "Name": "回転",
+                "ParameterID": "5",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "アンカーポイント",
+                "ParameterID": "6",
+                "StartKeyframe": "-91445760000000000,0.5:0.5,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "アンチフリッカー",
+                "ParameterID": "7",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (左端)",
+                "ParameterID": "8",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (上端)",
+                "ParameterID": "9",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (右端)",
+                "ParameterID": "10",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (下端)",
+                "ParameterID": "11",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              }
+            ]
+          }
+        ],
+        "source_xml": "<VideoMediaSource ObjectID=\"906\" ClassID=\"e64ddf74-8fac-4682-8aa8-0e0ca2248949\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"376952df-c580-42e3-9d35-b7525a40b1a7\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>290928758400000</OriginalDuration>\n\t</VideoMediaSource>\n\t"
+      }
+    ]
+  },
+  {
+    "uid": "01cc6fec-369b-4949-9623-d4ae3d7530bd",
+    "name": "ネストされたシーケンス 03",
+    "tracks": [
+      {
+        "track": "V1",
+        "settings": "<VideoClipTrack ObjectUID=\"39261712-0985-4d98-94f6-50e2d0e88dfc\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<MZ.SourceTrackState>2</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>0</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>1</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t</VideoClipTrack>\n\t"
+      },
+      {
+        "track": "A1",
+        "settings": "<AudioClipTrack ObjectUID=\"40eaa5d2-60f7-4dd5-bb9e-66f87a943800\" ClassID=\"097f6203-99ae-11d5-84f2-8cf14bde7040\" Version=\"7\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<TL.SQTrackAudioKeyframeStyle>0</TL.SQTrackAudioKeyframeStyle>\n\t\t\t\t\t\t<CM.KeyframeMode>true</CM.KeyframeMode>\n\t\t\t\t\t\t<MZ.SourceTrackState>0</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>-1</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>2</ID>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</M"
+      },
+      {
+        "track": "A2",
+        "settings": "<AudioClipTrack ObjectUID=\"104497c6-df13-49d7-b254-a53765f2d638\" ClassID=\"097f6203-99ae-11d5-84f2-8cf14bde7040\" Version=\"7\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<TL.SQTrackAudioKeyframeStyle>0</TL.SQTrackAudioKeyframeStyle>\n\t\t\t\t\t\t<MZ.SourceTrackState>0</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>-1</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>3</ID>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1925\" />\n\t\t\t\t\t<TrackItem Index=\"1\" ObjectRef=\"1926\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</ClipI"
+      }
+    ],
+    "rows": [
+      {
+        "id": "1925",
+        "track": "A2",
+        "start": 0.0,
+        "end": 0.36666666666666664,
+        "name": "Axol x Alex Skrindo - You [NCS Release].mp3",
+        "in": 67.53333333333333,
+        "out": 67.9,
+        "path": "J:\\素材\\BGM\\BGM\\NCS\\Axol x Alex Skrindo - You [NCS Release].mp3",
+        "source_type": "AudioMediaSource",
+        "effects": [
+          {
+            "id": "5372",
+            "name": "ボリューム",
+            "match": "Internal Volume Stereo",
+            "params": [
+              {
+                "Name": "ミュート"
+              },
+              {
+                "Name": "レベル",
+                "StartKeyframe": "-91445760000000000,0.015377094038,0,0,0,0,0,0",
+                "CurrentValue": "0.01537709403783083"
+              }
+            ]
+          },
+          {
+            "id": "5373",
+            "name": "チャンネルボリューム",
+            "match": "Internal Channel Volume Stereo",
+            "params": [
+              {
+                "Name": "バイパス"
+              },
+              {
+                "Name": "左",
+                "StartKeyframe": "-91445760000000000,0.177827939391,0,0,0,0,0,0",
+                "CurrentValue": "0.17782793939113617"
+              },
+              {
+                "Name": "右",
+                "StartKeyframe": "-91445760000000000,0.177827939391,0,0,0,0,0,0",
+                "CurrentValue": "0.17782793939113617"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              }
+            ]
+          }
+        ],
+        "source_xml": "<AudioMediaSource ObjectID=\"520\" ClassID=\"f588da05-fc2a-4fbc-9383-74d653b379e3\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"1df020c5-5985-4671-aec2-b84877cf6b17\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>49533421644000</OriginalDuration>\n\t</AudioMediaSource>\n\t"
+      },
+      {
+        "id": "1926",
+        "track": "A2",
+        "start": 0.36666666666666664,
+        "end": 3.4,
+        "name": "Axol x Alex Skrindo - You [NCS Release].mp3",
+        "in": 67.53333333333333,
+        "out": 70.56666666666666,
+        "path": "J:\\素材\\BGM\\BGM\\NCS\\Axol x Alex Skrindo - You [NCS Release].mp3",
+        "source_type": "AudioMediaSource",
+        "effects": [
+          {
+            "id": "5375",
+            "name": "ボリューム",
+            "match": "Internal Volume Stereo",
+            "params": [
+              {
+                "Name": "ミュート"
+              },
+              {
+                "Name": "レベル",
+                "StartKeyframe": "-91445760000000000,0.015377094038,0,0,0,0,0,0",
+                "CurrentValue": "0.01537709403783083"
+              }
+            ]
+          },
+          {
+            "id": "5376",
+            "name": "チャンネルボリューム",
+            "match": "Internal Channel Volume Stereo",
+            "params": [
+              {
+                "Name": "バイパス"
+              },
+              {
+                "Name": "左",
+                "StartKeyframe": "-91445760000000000,0.177827939391,0,0,0,0,0,0",
+                "CurrentValue": "0.17782793939113617"
+              },
+              {
+                "Name": "右",
+                "StartKeyframe": "-91445760000000000,0.177827939391,0,0,0,0,0,0",
+                "CurrentValue": "0.17782793939113617"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              }
+            ]
+          }
+        ],
+        "source_xml": "<AudioMediaSource ObjectID=\"520\" ClassID=\"f588da05-fc2a-4fbc-9383-74d653b379e3\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"1df020c5-5985-4671-aec2-b84877cf6b17\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>49533421644000</OriginalDuration>\n\t</AudioMediaSource>\n\t"
+      }
+    ]
+  },
+  {
+    "uid": "8b2658f7-c959-49d4-96d7-9d7bd263233d",
+    "name": "ネストされたシーケンス 04",
+    "tracks": [
+      {
+        "track": "V1",
+        "settings": "<VideoClipTrack ObjectUID=\"69fb2cda-330e-4f27-b2e6-ac3ba06d4010\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<MZ.SourceTrackState>2</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>0</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>1</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t</VideoClipTrack>\n\t"
+      },
+      {
+        "track": "A1",
+        "settings": "<AudioClipTrack ObjectUID=\"14f549e3-bb62-446a-a928-37d7e7fb4240\" ClassID=\"097f6203-99ae-11d5-84f2-8cf14bde7040\" Version=\"7\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<TL.SQTrackAudioKeyframeStyle>0</TL.SQTrackAudioKeyframeStyle>\n\t\t\t\t\t\t<CM.KeyframeMode>true</CM.KeyframeMode>\n\t\t\t\t\t\t<MZ.SourceTrackState>0</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>-1</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>2</ID>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</M"
+      },
+      {
+        "track": "A2",
+        "settings": "<AudioClipTrack ObjectUID=\"60a2e1ee-1d68-493d-b3af-91b2d92f333d\" ClassID=\"097f6203-99ae-11d5-84f2-8cf14bde7040\" Version=\"7\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackShy>0</TL.SQTrackShy>\n\t\t\t\t\t\t<TL.SQTrackAudioKeyframeStyle>0</TL.SQTrackAudioKeyframeStyle>\n\t\t\t\t\t\t<MZ.SourceTrackState>0</MZ.SourceTrackState>\n\t\t\t\t\t\t<MZ.SourceTrackNumber>-1</MZ.SourceTrackNumber>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>81</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>3</ID>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1934\" />\n\t\t\t\t\t<TrackItem Index=\"1\" ObjectRef=\"1935\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</ClipI"
+      }
+    ],
+    "rows": [
+      {
+        "id": "1934",
+        "track": "A2",
+        "start": 0.0,
+        "end": 0.5333333333333333,
+        "name": "Axol x Alex Skrindo - You [NCS Release].mp3",
+        "in": 67.0,
+        "out": 67.53333333333333,
+        "path": "J:\\素材\\BGM\\BGM\\NCS\\Axol x Alex Skrindo - You [NCS Release].mp3",
+        "source_type": "AudioMediaSource",
+        "effects": [
+          {
+            "id": "5384",
+            "name": "ボリューム",
+            "match": "Internal Volume Stereo",
+            "params": [
+              {
+                "Name": "ミュート"
+              },
+              {
+                "Name": "レベル",
+                "StartKeyframe": "-91445760000000000,0.185377076268,0,0,0,0,0,0",
+                "CurrentValue": "0.18537707626819611"
+              }
+            ]
+          },
+          {
+            "id": "5385",
+            "name": "チャンネルボリューム",
+            "match": "Internal Channel Volume Stereo",
+            "params": [
+              {
+                "Name": "バイパス"
+              },
+              {
+                "Name": "左",
+                "StartKeyframe": "-91445760000000000,0.177827939391,0,0,0,0,0,0",
+                "CurrentValue": "0.17782793939113617"
+              },
+              {
+                "Name": "右",
+                "StartKeyframe": "-91445760000000000,0.177827939391,0,0,0,0,0,0",
+                "CurrentValue": "0.17782793939113617"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              }
+            ]
+          }
+        ],
+        "source_xml": "<AudioMediaSource ObjectID=\"520\" ClassID=\"f588da05-fc2a-4fbc-9383-74d653b379e3\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"1df020c5-5985-4671-aec2-b84877cf6b17\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>49533421644000</OriginalDuration>\n\t</AudioMediaSource>\n\t"
+      },
+      {
+        "id": "1935",
+        "track": "A2",
+        "start": 0.5333333333333333,
+        "end": 10.9,
+        "name": "Axol x Alex Skrindo - You [NCS Release].mp3",
+        "in": 67.0,
+        "out": 77.36666666666666,
+        "path": "J:\\素材\\BGM\\BGM\\NCS\\Axol x Alex Skrindo - You [NCS Release].mp3",
+        "source_type": "AudioMediaSource",
+        "effects": [
+          {
+            "id": "5387",
+            "name": "ボリューム",
+            "match": "Internal Volume Stereo",
+            "params": [
+              {
+                "Name": "ミュート"
+              },
+              {
+                "Name": "レベル",
+                "StartKeyframe": "-91445760000000000,0.015377094038,0,0,0,0,0,0",
+                "CurrentValue": "0.01537709403783083"
+              }
+            ]
+          },
+          {
+            "id": "5388",
+            "name": "チャンネルボリューム",
+            "match": "Internal Channel Volume Stereo",
+            "params": [
+              {
+                "Name": "バイパス"
+              },
+              {
+                "Name": "左",
+                "StartKeyframe": "-91445760000000000,0.177827939391,0,0,0,0,0,0",
+                "CurrentValue": "0.17782793939113617"
+              },
+              {
+                "Name": "右",
+                "StartKeyframe": "-91445760000000000,0.177827939391,0,0,0,0,0,0",
+                "CurrentValue": "0.17782793939113617"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              },
+              {
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0",
+                "CurrentValue": "0"
+              }
+            ]
+          }
+        ],
+        "source_xml": "<AudioMediaSource ObjectID=\"520\" ClassID=\"f588da05-fc2a-4fbc-9383-74d653b379e3\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"1df020c5-5985-4671-aec2-b84877cf6b17\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>49533421644000</OriginalDuration>\n\t</AudioMediaSource>\n\t"
+      }
+    ]
+  },
+  {
+    "uid": "0afde190-fd6b-4a83-bc25-cbdb0c4b0ce4",
+    "name": "ネストされたシーケンス 07",
+    "tracks": [
+      {
+        "track": "V1",
+        "settings": "<VideoClipTrack ObjectUID=\"374b9b33-f4a6-4c1b-add0-7f3c361106a0\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>1</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t</VideoClipTrack>\n\t"
+      },
+      {
+        "track": "V2",
+        "settings": "<VideoClipTrack ObjectUID=\"09aab057-25e1-4fc4-8a83-27cdda1040a2\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<ID>2</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>1</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t</VideoClipTrack>\n\t"
+      },
+      {
+        "track": "V3",
+        "settings": "<VideoClipTrack ObjectUID=\"ba77723b-75ae-4274-85a2-ee32749895e9\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<ID>3</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>2</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1941\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>2</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>2</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t</VideoClipTrack>\n\t"
+      },
+      {
+        "track": "V4",
+        "settings": "<VideoClipTrack ObjectUID=\"18b29b94-1080-4200-b8a2-f94676cfb92d\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<ID>4</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>3</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1942\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>3</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>3</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t</VideoClipTrack>\n\t"
+      },
+      {
+        "track": "V5",
+        "settings": "<VideoClipTrack ObjectUID=\"88fa9741-8628-4bc7-8513-c64361c67f06\" ClassID=\"f68dcd81-8805-11d5-af2d-9bfa89d4ddd4\" Version=\"1\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<ID>5</ID>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>4</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<TrackItems Version=\"1\">\n\t\t\t\t\t<TrackItem Index=\"0\" ObjectRef=\"1943\" />\n\t\t\t\t</TrackItems>\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>4</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>228cda18-3625-4d2d-951e-348879e4ed93</MediaType>\n\t\t\t\t<Index>4</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t</VideoClipTrack>\n\t"
+      },
+      {
+        "track": "A1",
+        "settings": "<AudioClipTrack ObjectUID=\"c2d4ea9c-e8f1-4f49-914b-80f9892a0ccd\" ClassID=\"097f6203-99ae-11d5-84f2-8cf14bde7040\" Version=\"7\">\n\t\t<ClipTrack Version=\"2\">\n\t\t\t<Track Version=\"4\">\n\t\t\t\t<Node Version=\"1\">\n\t\t\t\t\t<Properties Version=\"1\">\n\t\t\t\t\t\t<MZ.TrackTargeted>1</MZ.TrackTargeted>\n\t\t\t\t\t\t<TL.SQTrackExpanded>0</TL.SQTrackExpanded>\n\t\t\t\t\t\t<CM.KeyframeMode>true</CM.KeyframeMode>\n\t\t\t\t\t\t<TL.SQTrackExpandedHeight>41</TL.SQTrackExpandedHeight>\n\t\t\t\t\t</Properties>\n\t\t\t\t</Node>\n\t\t\t\t<ID>2</ID>\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</Track>\n\t\t\t<ClipItems Version=\"3\">\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</ClipItems>\n\t\t\t<TransitionItems Version=\"3\">\n\t\t\t\t<MediaType>80b8e3d5-6dca-4195-aefb-cb5f407ab009</MediaType>\n\t\t\t\t<Index>0</Index>\n\t\t\t</TransitionItems>\n\t\t</ClipTrack>\n\t\t<AudioTrack Version=\"12\">\n\t\t\t<ComponentOwner Version=\"1\">\n\t\t\t\t<Components ObjectRef=\"1944\" />\n\t\t\t</ComponentOwner>\n\t\t\t<Panner ObjectRef=\"1945\" "
+      }
+    ],
+    "rows": [
+      {
+        "id": "1941",
+        "track": "V3",
+        "start": 0.0,
+        "end": 1.75,
+        "name": "2026-02-10 22-57-08.mp4.00_14_38_16.静止画001.png",
+        "in": 3600.0,
+        "out": 3601.75,
+        "path": "C:\\Users\\user0\\Downloads\\2026-02-10 22-57-08.mp4.00_14_38_16.静止画001.png",
+        "source_type": "VideoMediaSource",
+        "effects": [
+          {
+            "id": "5394",
+            "name": "不透明度",
+            "match": "AE.ADBE Opacity",
+            "params": [
+              {
+                "Name": "不透明度",
+                "ParameterID": "1",
+                "StartKeyframe": "-91445760000000000,6.,0,0,0,0,0,0",
+                "CurrentValue": "6"
+              },
+              {
+                "Name": "描画モード",
+                "ParameterID": "2",
+                "StartKeyframe": "-91445760000000000,18,0,0,0,0,0,0"
+              },
+              {
+                "Name": "描画モード",
+                "ParameterID": "3",
+                "StartKeyframe": "-91445760000000000,0,0,0,0,0,0,0"
+              }
+            ]
+          },
+          {
+            "id": "5395",
+            "name": "モーション",
+            "match": "AE.ADBE Motion",
+            "params": [
+              {
+                "Name": "位置",
+                "ParameterID": "1",
+                "StartKeyframe": "-91445760000000000,0.74472459009243241:0.15057737758526438,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "スケール",
+                "ParameterID": "2",
+                "StartKeyframe": "-91445760000000000,171.730758666992,0,0,0,0,0,0"
+              },
+              {
+                "Name": "スケール (幅)",
+                "ParameterID": "3",
+                "StartKeyframe": "-91445760000000000,171.730758666992,0,0,0,0,0,0"
+              },
+              {
+                "Name": " ",
+                "ParameterID": "4",
+                "StartKeyframe": "-91445760000000000,true,0,0,0,0,0,0"
+              },
+              {
+                "Name": "回転",
+                "ParameterID": "5",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "アンカーポイント",
+                "ParameterID": "6",
+                "StartKeyframe": "-91445760000000000,0.5:0.5,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "アンチフリッカー",
+                "ParameterID": "7",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (左端)",
+                "ParameterID": "8",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (上端)",
+                "ParameterID": "9",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (右端)",
+                "ParameterID": "10",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (下端)",
+                "ParameterID": "11",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              }
+            ]
+          }
+        ],
+        "source_xml": "<VideoMediaSource ObjectID=\"595\" ClassID=\"e64ddf74-8fac-4682-8aa8-0e0ca2248949\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"4d4b4124-56e1-4fe0-9754-4128192881b6\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>10973491200000000</OriginalDuration>\n\t</VideoMediaSource>\n\t"
+      },
+      {
+        "id": "1942",
+        "track": "V4",
+        "start": 0.0,
+        "end": 1.75,
+        "name": "2026-02-10 22-57-08.mp4.00_14_38_16.静止画001.png",
+        "in": 3600.0,
+        "out": 3601.75,
+        "path": "C:\\Users\\user0\\Downloads\\2026-02-10 22-57-08.mp4.00_14_38_16.静止画001.png",
+        "source_type": "VideoMediaSource",
+        "effects": [
+          {
+            "id": "5397",
+            "name": "不透明度",
+            "match": "AE.ADBE Opacity",
+            "params": [
+              {
+                "Name": "不透明度",
+                "ParameterID": "1",
+                "StartKeyframe": "-91445760000000000,100.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "描画モード",
+                "ParameterID": "2",
+                "StartKeyframe": "-91445760000000000,18,0,0,0,0,0,0"
+              },
+              {
+                "Name": "描画モード",
+                "ParameterID": "3",
+                "StartKeyframe": "-91445760000000000,0,0,0,0,0,0,0"
+              }
+            ]
+          },
+          {
+            "id": "5398",
+            "name": "モーション",
+            "match": "AE.ADBE Motion",
+            "params": [
+              {
+                "Name": "位置",
+                "ParameterID": "1",
+                "StartKeyframe": "-91445760000000000,0.74472459009243241:0.15057737758526438,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "スケール",
+                "ParameterID": "2",
+                "StartKeyframe": "-91445760000000000,171.730758666992,0,0,0,0,0,0"
+              },
+              {
+                "Name": "スケール (幅)",
+                "ParameterID": "3",
+                "StartKeyframe": "-91445760000000000,171.730758666992,0,0,0,0,0,0"
+              },
+              {
+                "Name": " ",
+                "ParameterID": "4",
+                "StartKeyframe": "-91445760000000000,true,0,0,0,0,0,0"
+              },
+              {
+                "Name": "回転",
+                "ParameterID": "5",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "アンカーポイント",
+                "ParameterID": "6",
+                "StartKeyframe": "-91445760000000000,0.5:0.5,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "アンチフリッカー",
+                "ParameterID": "7",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (左端)",
+                "ParameterID": "8",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (上端)",
+                "ParameterID": "9",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (右端)",
+                "ParameterID": "10",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (下端)",
+                "ParameterID": "11",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              }
+            ]
+          }
+        ],
+        "source_xml": "<VideoMediaSource ObjectID=\"595\" ClassID=\"e64ddf74-8fac-4682-8aa8-0e0ca2248949\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"4d4b4124-56e1-4fe0-9754-4128192881b6\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>10973491200000000</OriginalDuration>\n\t</VideoMediaSource>\n\t"
+      },
+      {
+        "id": "1943",
+        "track": "V5",
+        "start": 0.0,
+        "end": 1.75,
+        "name": "2026-02-10 22-57-08.mp4.00_14_38_16.静止画001.png",
+        "in": 3600.0,
+        "out": 3601.75,
+        "path": "C:\\Users\\user0\\Downloads\\2026-02-10 22-57-08.mp4.00_14_38_16.静止画001.png",
+        "source_type": "VideoMediaSource",
+        "effects": [
+          {
+            "id": "5400",
+            "name": "不透明度",
+            "match": "AE.ADBE Opacity",
+            "params": [
+              {
+                "Name": "不透明度",
+                "ParameterID": "1",
+                "StartKeyframe": "-91445760000000000,100.,0,0,0,0,0,0",
+                "CurrentValue": "100"
+              },
+              {
+                "Name": "描画モード",
+                "ParameterID": "2",
+                "StartKeyframe": "-91445760000000000,18,0,0,0,0,0,0"
+              },
+              {
+                "Name": "描画モード",
+                "ParameterID": "3",
+                "StartKeyframe": "-91445760000000000,0,0,0,0,0,0,0"
+              }
+            ]
+          },
+          {
+            "id": "5401",
+            "name": "モーション",
+            "match": "AE.ADBE Motion",
+            "params": [
+              {
+                "Name": "位置",
+                "ParameterID": "1",
+                "StartKeyframe": "-91445760000000000,0.74472459009243241:0.15057737758526438,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "スケール",
+                "ParameterID": "2",
+                "StartKeyframe": "-91445760000000000,171.730758666992,0,0,0,0,0,0"
+              },
+              {
+                "Name": "スケール (幅)",
+                "ParameterID": "3",
+                "StartKeyframe": "-91445760000000000,171.730758666992,0,0,0,0,0,0"
+              },
+              {
+                "Name": " ",
+                "ParameterID": "4",
+                "StartKeyframe": "-91445760000000000,true,0,0,0,0,0,0"
+              },
+              {
+                "Name": "回転",
+                "ParameterID": "5",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "アンカーポイント",
+                "ParameterID": "6",
+                "StartKeyframe": "-91445760000000000,0.5:0.5,0,0,0,0,0,0,5,4,0,0,0,0"
+              },
+              {
+                "Name": "アンチフリッカー",
+                "ParameterID": "7",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (左端)",
+                "ParameterID": "8",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (上端)",
+                "ParameterID": "9",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (右端)",
+                "ParameterID": "10",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              },
+              {
+                "Name": "切り抜き (下端)",
+                "ParameterID": "11",
+                "StartKeyframe": "-91445760000000000,0.,0,0,0,0,0,0"
+              }
+            ]
+          }
+        ],
+        "source_xml": "<VideoMediaSource ObjectID=\"595\" ClassID=\"e64ddf74-8fac-4682-8aa8-0e0ca2248949\" Version=\"2\">\n\t\t<MediaSource Version=\"4\">\n\t\t\t<Content Version=\"10\">\n\t\t\t</Content>\n\t\t\t<Media ObjectURef=\"4d4b4124-56e1-4fe0-9754-4128192881b6\" />\n\t\t</MediaSource>\n\t\t<OriginalDuration>10973491200000000</OriginalDuration>\n\t</VideoMediaSource>\n\t"
+      }
+    ]
+  }
+]

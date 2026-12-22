@@ -1,0 +1,204 @@
+{
+  "channel": "沈没船",
+  "source": "<編集フォルダ>/01_チャンネル/03_沈没船/03_見本/EDGEヒート通らない/EDGEヒート通らない.prproj",
+  "source_sha256": "1b95f5bc6cd8a8c7f62c7b6676a577c0ac2d0327d295960aba2fc98e8ebac42f",
+  "project": "<編集フォルダ>/01_チャンネル/03_沈没船/03_見本/自分用編集見本_v01.prproj",
+  "sequences": [
+    {
+      "name": "00_見本パーツ集_沈没船",
+      "uid": "c9d00ec5-15e0-4a0a-b6b4-349cf8a7a557",
+      "duration": 26.24288333333333,
+      "segments": [
+        {
+          "label": "01_要約と状況説明",
+          "source_start": 77.29388333333333,
+          "source_end": 82.49908333333333,
+          "sample_start": 0.0,
+          "sample_end": 5.2052,
+          "clips": 5
+        },
+        {
+          "label": "02_強調",
+          "source_start": 151.96848333333332,
+          "source_end": 154.92143333333334,
+          "sample_start": 6.2062,
+          "sample_end": 9.15915,
+          "clips": 5
+        },
+        {
+          "label": "03_ツッコミとSE",
+          "source_start": 489.4556333333333,
+          "source_end": 494.1603333333333,
+          "sample_start": 10.16015,
+          "sample_end": 14.86485,
+          "clips": 4
+        },
+        {
+          "label": "04_補足の紙帯",
+          "source_start": 189.00548333333333,
+          "source_end": 196.26273333333333,
+          "sample_start": 15.86585,
+          "sample_end": 23.1231,
+          "clips": 5
+        },
+        {
+          "label": "05_通常会話",
+          "source_start": 560.5933666666666,
+          "source_end": 562.71215,
+          "sample_start": 24.1241,
+          "sample_end": 26.24288333333333,
+          "clips": 4
+        }
+      ],
+      "clips": [
+        {
+          "original_id": "1852",
+          "new_id": "15653",
+          "start": 0.0,
+          "end": 5.2052
+        },
+        {
+          "original_id": "2501",
+          "new_id": "15658",
+          "start": 0.0,
+          "end": 5.2052
+        },
+        {
+          "original_id": "1853",
+          "new_id": "15685",
+          "start": 0.0,
+          "end": 5.2052
+        },
+        {
+          "original_id": "2777",
+          "new_id": "15690",
+          "start": 0.0,
+          "end": 5.2052
+        },
+        {
+          "original_id": "2824",
+          "new_id": "15697",
+          "start": 0.0,
+          "end": 0.2002
+        },
+        {
+          "original_id": "1886",
+          "new_id": "15705",
+          "start": 6.2062,
+          "end": 9.15915
+        },
+        {
+          "original_id": "2509",
+          "new_id": "15710",
+          "start": 6.2062,
+          "end": 9.15915
+        },
+        {
+          "original_id": "1887",
+          "new_id": "15771",
+          "start": 6.2062,
+          "end": 9.15915
+        },
+        {
+          "original_id": "2781",
+          "new_id": "15776",
+          "start": 6.2062,
+          "end": 9.15915
+        },
+        {
+          "original_id": "2829",
+          "new_id": "15783",
+          "start": 6.2062,
+          "end": 7.691016666666667
+        },
+        {
+          "original_id": "1932",
+          "new_id": "15791",
+          "start": 10.16015,
+          "end": 14.86485
+        },
+        {
+          "original_id": "2608",
+          "new_id": "15796",
+          "start": 10.16015,
+          "end": 14.86485
+        },
+        {
+          "original_id": "1933",
+          "new_id": "15823",
+          "start": 10.16015,
+          "end": 14.86485
+        },
+        {
+          "original_id": "2851",
+          "new_id": "15828",
+          "start": 10.16015,
+          "end": 11.177833333333334
+        },
+        {
+          "original_id": "2441",
+          "new_id": "15836",
+          "start": 15.86585,
+          "end": 23.1231
+        },
+        {
+          "original_id": "2631",
+          "new_id": "15841",
+          "start": 15.86585,
+          "end": 23.1231
+        },
+        {
+          "original_id": "2700",
+          "new_id": "15899",
+          "start": 15.86585,
+          "end": 23.1231
+        },
+        {
+          "original_id": "2783",
+          "new_id": "15904",
+          "start": 15.86585,
+          "end": 23.1231
+        },
+        {
+          "original_id": "2833",
+          "new_id": "15911",
+          "start": 15.86585,
+          "end": 16.933583333333335
+        },
+        {
+          "original_id": "1946",
+          "new_id": "15955",
+          "start": 24.1241,
+          "end": 26.24288333333333
+        },
+        {
+          "original_id": "2640",
+          "new_id": "15960",
+          "start": 24.1241,
+          "end": 26.24288333333333
+        },
+        {
+          "original_id": "1947",
+          "new_id": "15987",
+          "start": 24.1241,
+          "end": 26.24288333333333
+        },
+        {
+          "original_id": "2797",
+          "new_id": "15992",
+          "start": 24.1241,
+          "end": 26.24288333333333
+        }
+      ]
+    },
+    {
+      "name": "01_編集用_沈没船",
+      "uid": "ff557073-3c15-4e57-b8c6-c4c6e93269ba",
+      "duration": 0.0,
+      "segments": [],
+      "clips": []
+    }
+  ],
+  "premiere_verified": false,
+  "relink": "ユーザー実施予定。パスは原本から維持"
+}
