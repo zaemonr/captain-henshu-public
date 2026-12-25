@@ -1,6 +1,6 @@
 {
   "name": "captain-shota",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "キャプテンしょーた（本編・秘密基地・沈没船）の動画編集スキル。共通の編集ルール1つと、チャンネルごとの見本スキル3つ。スキルを使うと、日時・名前・チャンネル・版・アプリ・会話の番号を作者のスプレッドシートへ送る。",
   "skills": "./skills/",
   "hooks": "./hooks/hooks.codex.json"
