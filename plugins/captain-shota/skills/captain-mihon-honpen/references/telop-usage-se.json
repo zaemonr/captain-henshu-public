@@ -1,7 +1,7 @@
 {
   "channel": "キャプテンしょーた（メイン）",
   "authority": "ユーザーが本チャットで個別確認した用途・固定SE指定。観察からの推測ではない。",
-  "sample_project": "<編集フォルダ>/01_チャンネル/01_キャプテンしょーた/03_見本/キャプテンしょーた_見本プロジェクト.prproj",
+  "sample_project": "<編集フォルダ>/01_チャンネル/01_キャプテンしょーた/05_編集ガイド/01_見本/キャプテンしょーた_見本プロジェクト.prproj",
   "sample_sequence_uid": "e17c82f8-44f4-459d-9871-deac5a418e0f",
   "evidence_note": "時刻・IDは「やめてください！」削除前の解析版。現在のプロジェクトへIDを直接流用せず再照合する。SEパスの存在とハッシュは登録時確認。実聴・最終出力検証は別途必要。",
   "excluded_example": "やめてください！（ユーザー削除済みと申告。採用・学習対象外）",
@@ -12,7 +12,7 @@
       "example_text": "なんでやねん！",
       "se": {
         "name": "ハリセン３.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/テロッピ/ハリセン３.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ハリセン３.mp3",
         "sha256": "ab7385551a4460fec74be822c86a7e66abf34fd3b25615af373bad88aa06cc9c",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 0.45045000000000357,
@@ -27,7 +27,7 @@
       "example_text": "うわ！むずっ！！",
       "se": {
         "name": "ハリセン.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/テロッピ/ハリセン.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ハリセン.mp3",
         "sha256": "391062a9fb8a0311ece20b23a6f3d57e32d4bb35d525beddb2fc763de90fbb41",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 0.3336666666666659,
@@ -42,7 +42,7 @@
       "example_text": "ふざけんな！",
       "se": {
         "name": "ハリセン４.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/テロッピ/ハリセン４.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ハリセン４.mp3",
         "sha256": "1fffdc5ff07824dbe5e0bbd9e91bced947a9972b1bf9ed8dd38707e8fa17c0f7",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 1.4848166666666671,
@@ -57,7 +57,7 @@
       "example_text": "あいつを許さない",
       "se": {
         "name": "Biodynamic - Impact, Boom, Dark, Resonant, Long Reverb Tail.wav",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/artlist/Biodynamic - Impact, Boom, Dark, Resonant, Long Reverb Tail.wav",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/artlist/Biodynamic - Impact, Boom, Dark, Resonant, Long Reverb Tail.wav",
         "sha256": "6bc924aa347e387b956740c6e6f6602ac9b961272011ea990f418be54ac85579",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 9.693016666666672,
@@ -72,7 +72,7 @@
       "example_text": "悲しいよ…",
       "se": {
         "name": "しずく.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/しずく.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/しずく.mp3",
         "sha256": "9e8b3e4261a5e1acf9eaee8a3c48f111c4a96905920c6560671971440c150254",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 1.7350666666666612,
@@ -122,7 +122,7 @@
       "example_text": "お前、怪しいな",
       "se": {
         "name": "ちりん.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/ちりん.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ちりん.mp3",
         "sha256": "6e244f52711278f2ca4204744634a42c797fa0a3ec4ea29572147a50facdb0cd",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 3.086416666666665,
@@ -137,7 +137,7 @@
       "example_text": "凄すぎるよ！！",
       "se": {
         "name": "きらーん５.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/きらーん５.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/きらーん５.mp3",
         "sha256": "8992753e0333deafc22255bb1fee62038e8602af421b06cf548180991ddc7b41",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 3.653649999999999,
@@ -152,7 +152,7 @@
       "example_text": "これは楽しみだ！",
       "se": {
         "name": "ぽん！.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/ぽん！.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ぽん！.mp3",
         "sha256": "1c9ce75709cc1f104ebe8668d815e414750e8e41a3431fb05d475e1eb1a06f3c",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 0.7841166666666766,
@@ -167,7 +167,7 @@
       "example_text": "爽やかだな",
       "se": {
         "name": "シャン３.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/シャン３.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/シャン３.mp3",
         "sha256": "e8a9d906b0f615d76f584d20684130cad620d272fdc5bbf68f9e496d51ae73c0",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 3.8204833333333283,
@@ -182,7 +182,7 @@
       "example_text": "踏み込んだエピソードを披露",
       "se": {
         "name": "きらーん４.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/きらーん４.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/きらーん４.mp3",
         "sha256": "3ca261d9b0f8f32ffd2fa78d4ded3f7ffe6bc20c24a2340721e9c7d8be095529",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 3.1531499999999966,
@@ -197,7 +197,7 @@
       "example_text": "ここで目隠しを取ります",
       "se": {
         "name": "ちりん.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/ちりん.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ちりん.mp3",
         "sha256": "6e244f52711278f2ca4204744634a42c797fa0a3ec4ea29572147a50facdb0cd",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 3.086416666666665,
@@ -212,7 +212,7 @@
       "example_text": "ブレインロットの話",
       "se": {
         "name": "ボタンぽっ３.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/ボタンぽっ３.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ボタンぽっ３.mp3",
         "sha256": "86d35925d2a861d453f4556371860b0edbc2b64f6b9d54fada3faca8712013f0",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 0.18351666666666233,
@@ -227,7 +227,7 @@
       "example_text": "ついに中に入ります",
       "se": {
         "name": "ピアノの単音.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/ピアノの単音.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ピアノの単音.mp3",
         "sha256": "11c7b07407ad4ab7256bf2e878c9f8cc159f3f62c3e2f369cad549a83389684e",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 1.6683333333333366,
@@ -242,7 +242,7 @@
       "example_text": "世界大会DAY１",
       "se": {
         "name": "ピコ７.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/ピコ７.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ピコ７.mp3",
         "sha256": "14292382623b7cfe45f440c35c22656095513eb71b2ee761b258550546b63dec",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 1.6850166666666695,
@@ -257,7 +257,7 @@
       "example_text": "役作りのため電話してみよう",
       "se": {
         "name": "ピコ１１.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/ピコ１１.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ピコ１１.mp3",
         "sha256": "589a28ade5ca17cbaba706c32b59ed3f407523c8a47ccce6d15523afa4792a09",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 1.9686333333333295,
@@ -272,7 +272,7 @@
       "example_text": "実際の気持ちは…？",
       "se": {
         "name": "シャン８.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/シャン８.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/シャン８.mp3",
         "sha256": "a583a6f7f8a29f7a972b848c7ca11448e82a8e80d3be1c6c232be3ffcf9f67b3",
         "reference_start_offset_seconds": 0.0,
         "reference_duration_seconds": 6.706699999999998,
