@@ -90,19 +90,31 @@
       "evidence_clip_id_before_deletion": "574"
     },
     {
+      "template_name": "呆れ_白明朝",
+      "use": "呆れ・冷めた反応・皮肉の一言（すべった空気、白けた一言）。冷静な指摘と、ただの強調は `通常_真面目ツッコミ`。強い怒りや意外さへの反応は「ツッコミ2・3」。",
+      "example_text": "４年じゃ無理だな",
+      "se": {
+        "name": "かぁ〜ぁ.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/かぁ〜ぁ.mp3",
+        "sha256": "78b77aa77cec1b1332250cb7c18d99a45bf45e8d908c6df0ea8726e75b31b785"
+      },
+      "added": "2026-12-25 ユーザー指定。見本プロジェクトには無い。例文は過去の本編（スノボ 10:17.77）"
+    },
+    {
       "template_name": "通常_アホ",
       "use": "的外れな発言や天然な反応をコミカルに見せる。普通に疑問を尋ねるだけの場面には使わない。",
       "example_text": "それどういう事？",
       "se": {
-        "name": "ハリセン.mp3",
-        "path": "<編集フォルダ>/03_共通素材/01_音源/02_効果音/素材集/効果音等/テロッピ/ハリセン.mp3",
-        "sha256": "391062a9fb8a0311ece20b23a6f3d57e32d4bb35d525beddb2fc763de90fbb41",
+        "name": "ぽん！９.mp3",
+        "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/ぽん！９.mp3",
+        "sha256": "5bf91bb9d76b9dfc4079c1cf6e8f44a884f84607dbcf6fa437caff7437e82692",
         "reference_start_offset_seconds": 0.0,
-        "reference_duration_seconds": 0.333666666666673,
+        "reference_duration_seconds": 2.4024,
         "reference_source_in_seconds": 0.0
       },
       "evidence_start_seconds_before_deletion": 77.5775,
-      "evidence_clip_id_before_deletion": "575"
+      "evidence_clip_id_before_deletion": "575",
+      "changed": "2026-12-25 ユーザー指定で「ハリセン.mp3」から変更。見本プロジェクトの77.578秒の配置と同じ"
     },
     {
       "template_name": "怪しい",
@@ -269,5 +281,26 @@
       "evidence_start_seconds_before_deletion": 123.59013333333333,
       "evidence_clip_id_before_deletion": "586"
     }
-  ]
+  ],
+  "speech_telop_se": {
+    "note": "2026-12-25 ユーザー指定。本編だけ。ここぞという所だけに付ける（telop-usage-se.md の「喋りテロップの効果音」）",
+    "entries": [
+      {
+        "use": "驚いて聞き返す質問",
+        "se": {
+          "name": "え？.mp3",
+          "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/え？.mp3",
+          "sha256": "dfb092bbb5a3a99361049cbdc365f4cbd5767b09ad1e6f0d6c2978b4f6af40a4"
+        }
+      },
+      {
+        "use": "驚き・感嘆",
+        "se": {
+          "name": "かっ！.mp3",
+          "path": "<編集フォルダ>/03_共通素材/01_音源/02_SE/テロッピ/かっ！.mp3",
+          "sha256": "3e04bbf5dddd1a42557130d8a9ecf93232dd89219f08a5036b2b0fdc8da01fce"
+        }
+      }
+    ]
+  }
 }
